@@ -1,0 +1,152 @@
+{
+   "id": "swade-modern-arms",
+   "title": "SWADE Modern Arms",
+   "description": "Personal equipment compendia for Savage Worlds Adventure Edition.",
+   "version": "#{VERSION}#",
+   "compatibility": {
+      "minimum": "14",
+      "verified": "14",
+      "maximum": "14"
+   },
+   "relationships": {
+      "systems": [
+         {
+            "id": "swade",
+            "type": "system",
+            "compatibility": {
+               "minimum": "6.0.4"
+            }
+         }
+      ],
+      "requires": [
+         {
+            "id": "swade-better-combat",
+            "type": "module"
+         }
+      ],
+      "recommends": [
+         {
+            "id": "swade-better-effects",
+            "type": "module"
+         },
+         {
+            "id": "swade-better-templates",
+            "type": "module"
+         },
+         {
+            "id": "swade-better-usables",
+            "type": "module"
+         },
+         {
+            "id": "swade-grid-inventory",
+            "type": "module"
+         },
+         {
+            "id": "swade-better-money",
+            "type": "module"
+         }
+      ]
+   },
+   "packs": [
+      {
+         "name": "modern-ops",
+         "label": "Modern Ops Equipment",
+         "path": "packs/modern-ops",
+         "type": "Item",
+         "system": "swade"
+      },
+      {
+         "name": "scifi-companion",
+         "label": "Sci-Fi Companion Equipment",
+         "path": "packs/scifi-companion",
+         "type": "Item",
+         "system": "swade"
+      },
+      {
+         "name": "scifi-toolkit",
+         "label": "Sci-Fi Gear Toolkit Equipment",
+         "path": "packs/scifi-toolkit",
+         "type": "Item",
+         "system": "swade"
+      },
+      {
+         "name": "ghost-ops",
+         "label": "Savage Ghost Ops Equipment",
+         "path": "packs/ghost-ops",
+         "type": "Item",
+         "system": "swade"
+      },
+      {
+         "name": "ghost-ops-second-strike",
+         "label": "Savage Ghost Ops Second Strike Equipment",
+         "path": "packs/ghost-ops-second-strike",
+         "type": "Item",
+         "system": "swade"
+      },
+      {
+         "name": "titan-effect",
+         "label": "Titan Effect Equipment",
+         "path": "packs/titan-effect",
+         "type": "Item",
+         "system": "swade"
+      },
+      {
+         "name": "agents-of-oblivion",
+         "label": "Agents of Oblivion Equipment",
+         "path": "packs/agents-of-oblivion",
+         "type": "Item",
+         "system": "swade"
+      },
+      {
+         "name": "book-gear-macros",
+         "label": "Book Gear Macros",
+         "path": "packs/book-gear-macros",
+         "type": "Macro",
+         "system": "swade"
+      }
+   ],
+   "packFolders": [
+      {
+         "name": "SWADE Modern Arms",
+         "sorting": "a",
+         "packs": ["book-gear-macros"],
+         "folders": [
+            { "name": "Modern Ops", "sorting": "a", "packs": ["modern-ops"] },
+            {
+               "name": "Sci-Fi Companion",
+               "sorting": "a",
+               "packs": ["scifi-companion"]
+            },
+            {
+               "name": "Sci-Fi Gear Toolkit",
+               "sorting": "a",
+               "packs": ["scifi-toolkit"]
+            },
+            {
+               "name": "Savage Ghost Ops",
+               "sorting": "a",
+               "packs": ["ghost-ops"]
+            },
+            {
+               "name": "Savage Ghost Ops Second Strike",
+               "sorting": "a",
+               "packs": ["ghost-ops-second-strike"]
+            },
+            {
+               "name": "Titan Effect",
+               "sorting": "a",
+               "packs": ["titan-effect"]
+            },
+            {
+               "name": "Agents of Oblivion",
+               "sorting": "a",
+               "packs": ["agents-of-oblivion"]
+            }
+         ]
+      }
+   ],
+   "esmodules": ["scripts/redirects.mjs"],
+   "url": "#{URL}#",
+   "manifest": "#{MANIFEST}#",
+   "download": "#{DOWNLOAD}#"
+}

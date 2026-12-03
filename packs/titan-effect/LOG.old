@@ -1,0 +1,9 @@
+2026/12/03-08:48:54.048 2ac Recovering log #173
+2026/12/03-08:48:54.048 2ac Level-0 table #175: started
+2026/12/03-08:48:54.051 2ac Level-0 table #175: 81442 bytes OK
+2026/12/03-08:48:54.053 2ac Delete type=0 #173
+2026/12/03-08:48:54.053 2ac Delete type=3 #172
+2026/12/03-08:48:54.053 5008 Compacting 4@0 + 0@1 files
+2026/12/03-08:48:54.057 5008 Generated table #177@0: 168 keys, 161987 bytes
+2026/12/03-08:48:54.057 5008 Compacted 4@0 + 0@1 files => 161987 bytes
+2026/12/03-08:48:54.057 5008 compacted to: files[ 0 1 1 0 0 0 0 ]
