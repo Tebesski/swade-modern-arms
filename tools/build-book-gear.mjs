@@ -6,6 +6,7 @@ import {supplyProfile} from "../../swade-better-combat/scripts/equipment.mjs";
 import {describeBookItem, itemText} from "./gear/descriptions.mjs";
 import {applyPackArtwork} from "./gear/artwork.mjs";
 import {applyBookSounds} from "../scripts/book-sounds.mjs";
+import {powerArmourMacros, powerArmourRows} from "./gear/power-armour.mjs";
 
 const require = createRequire(import.meta.url);
 const {ClassicLevel} = require(process.argv[2] ?? "classic-level");
@@ -132,13 +133,35 @@ function addTemplate(doc,row,damage) {
   doc.flags[templates] = {automation:{version:1,enabled:true,shapes:[row.shape],
     expiration:{enabled:true,amount:row.duration ?? 1,unit:"rounds"},behaviors}};
 }
+function foamTemplate(doc, append, pack) {
+  const tag = "sbe.restrict";
+  const guard = change(tag, {traits:["agility","strength"], linkedAttributes:["agility","strength"]}, "override");
+  const restriction = {signature:JSON.stringify([tag, guard.type, String(guard.value), guard.phase, guard.priority]),
+    predicate:{op:"not", child:{op:"flag", source:"roll", flag:"foam-escape"}}};
+  const penalty = ["agility", "strength"].map(trait => change(`system.stats.globalMods.${trait}`, -2));
+  const ordinary = append({kind:"effect",name:"Foam · Snared",page:50,weight:0,cost:0,
+    notes:"Pace and Agility- or Strength-linked checks suffer −2. On subsequent turns, try Agility or Strength at −2. An ally can attempt Strength at −2. Tag the escape roll foam-escape and enter its penalty. After three rounds the foam hardens and prevents further attempts.",
+    effects:[{changes:[change("system.pace.ground",-2),...penalty],flags:{[effects]:{conditions:[
+      null,...penalty.map(entry => ({signature:JSON.stringify([entry.key, entry.type, String(entry.value), entry.phase, entry.priority]),
+        predicate:{op:"not",child:{op:"flag",source:"roll",flag:"foam-escape"}}}))
+    ]}}}]} );
+  const held = append({kind:"effect",name:"Foam · Immobilised",page:50,weight:0,cost:0,
+    notes:"The victim cannot move or use Agility- or Strength-linked skills. On subsequent turns, try Agility or Strength at −4. An ally can attempt Strength at −2. Tag the escape roll foam-escape and enter its penalty. After three rounds the foam hardens and prevents further attempts.",
+    effects:[{changes:[guard], flags:{[effects]:{conditions:[restriction]}, "swade-modern-arms":{foamImmobilised:true}}}]} );
+  const apply = source => ({id:id(doc._id+source._id),type:"addEffect",triggers:["onPlace"],enabled:true,target:"all",
+    system:{effectUuid:`Compendium.swade-modern-arms.${pack}.Item.${source._id}`, removeOnExit:false}});
+  const automation = doc.flags[templates].automation;
+  automation.expiration = {enabled:true,removeOnPlacement:true};
+  automation.behaviors.push(apply(ordinary));
+  automation.raises = [{id:"foam-raise",level:1,mode:"replace",changes:[apply(held)]}];
+}
 function ammo(doc, row, pack) {
   const code = roundCode(pack,row.calibre ?? row.name);
   const count = row.capacity ?? 1;
   const subtype = row.kind === "charge" ? "charge" : row.capacity ? "magazine" : "loose";
   doc.type = combat + ".ammunition";
-  Object.assign(doc.system,{ammoCode:code,subtype,quantity:row.quantity ?? 1,destroyWhenEmpty:true});
-  if (subtype !== "loose") doc.system.charges = {hasCharges:true,charges:[{id:"book0001",name:"Rounds",value:count,max:count,
+  Object.assign(doc.system,{ammoCode:code,subtype,quantity:row.quantity ?? 1,destroyWhenEmpty:row.destroyWhenEmpty ?? true});
+  if (subtype !== "loose") doc.system.charges = {hasCharges:true,charges:[{id:"book0001",name:row.chargeLabel ?? "Rounds",value:count,max:count,
     rechargeType:"finite"}]};
   const supply = {kind:subtype === "charge" ? "pack" : "ammo",code,...row.supply};
   if (row.damageOverride) supply.damageOverride = formula(row.damageOverride);
@@ -201,14 +224,17 @@ function automaticAmmo(book,row) {
   return [standard];
 }
 
-function buildBook(book,pack) {
-  const rows = [...(weapons[book] ?? []), ...(extraGear[book] ?? [])];
+function buildBook(book, pack, rows = [...(weapons[book] ?? []), ...(extraGear[book] ?? [])]) {
   const byKey = new Map();
   const records = new Map();
   const append = row => {
     const key = row.key ?? `${row.kind}:${row.name}`;
     if (byKey.has(key)) return byKey.get(key);
     const doc = makeItem(book,pack,row,id(pack+":"+key));
+    if (row.dimensions) {
+      const [width, height] = row.dimensions;
+      Object.assign(doc.flags[inventory].item, {width, height, fillImage:true});
+    }
     byKey.set(key,doc);
     records.set(doc._id,doc);
     if (row.kind === "ammo" || row.kind === "charge") doc.ammoRef = ammo(doc,row,pack);
@@ -221,6 +247,8 @@ function buildBook(book,pack) {
     if (row.kind === "attachment") {
       doc.type = combat + ".attachment";
       doc.flags[combat].attachment = {slot:row.slot,...row.attachment};
+      if (row.chassisMod) doc.flags[combat].chassisMod = row.chassisMod;
+      if (row.startOff) doc.flags[combat].attachmentOff = true;
     }
     if (row.kind === "effect") doc.type = effects + ".effect";
     for (const [i,def] of (row.effects ?? []).entries()) doc.effects.push(effect(doc,row,def,i));
@@ -248,6 +276,25 @@ function buildBook(book,pack) {
   for (const row of rows) append(row);
   for (const row of rows) {
     const doc = append(row);
+    if (row.chassis) {
+      const battery = byKey.get("charge:" + row.charge);
+      const {_id, ammoRef, ownership, ...itemData} = structuredClone(battery);
+      const profile = supplyProfile({...battery, getFlag: (scope, key) => battery.flags[scope]?.[key]});
+      doc.flags[combat].chassis = row.chassis;
+      doc.flags[combat].equipment = {powered:true, poweredActions:[], packs:[ammoRef], pack:{
+        id:id(doc._id + ":battery"), profile, charge:profile.capacity, itemData:applyBookSounds(itemData), burned:false,
+        expiresAt:null, remainingDuration:null
+      }};
+      doc.flags[inventory].equippedWeight = 0;
+      doc.flags[inventory].item.bulk.equipped = 0;
+      doc.flags[inventory].item.weightlessMounted = true;
+      if (row.example) {
+        const fitted = row.installed.reduce((weight, key) => weight + byKey.get(key).system.weight, 0);
+        doc.system.weight = row.weight - fitted;
+        doc.flags[inventory].item.bulk.value = String(Math.ceil(doc.system.weight / 10));
+        Object.assign(doc.flags[combat].bookGear, {example:true, fittedWeight:row.weight});
+      }
+    }
     if (row.kind === "weapon" || row.kind === "grenade") {
       const refs = row.ammoKeys ? row.ammoKeys.map(key => {
         const source = byKey.get(key);
@@ -255,6 +302,7 @@ function buildBook(book,pack) {
         return source.ammoRef;
       }) : automaticAmmo(book,row).map(supply => append(supply).ammoRef);
       weapon(doc,row,refs);
+      if (row.foam) foamTemplate(doc, append, pack);
       if (refs.length && !row.thrown && !row.ammoKeys && /pistol|sidearm|handgun|rifle|machine|carbine|smg/i.test(row.category ?? "")
         && ["modern-ops","ghost-ops","ghost-ops-second-strike","titan-effect"].includes(pack)
         && !/tranquilizer/i.test(row.name)) {
@@ -301,19 +349,21 @@ const categories = ["Equipment", "Armour", "Weapons", "Ammunition", "Attachments
 const categoryOf = type => ({gear:"Equipment", armor:"Armour", shield:"Armour", weapon:"Weapons", consumable:"Consumables",
   [combat + ".ammunition"]:"Ammunition", [combat + ".attachment"]:"Attachments"})[type] ?? "Various";
 
-async function writePack(pack, docs, macro = false) {
+async function writePack(pack, docs, macro = false, append = false) {
   applyPackArtwork(docs);
-  if (!macro) docs.forEach(applyBookSounds);
+  if (!macro) docs.forEach(doc => applyBookSounds(doc));
   const root = process.argv[3] ? pathToFileURL(process.argv[3] + "/") : new URL("../packs/", import.meta.url);
   const path = fileURLToPath(new URL(`${pack}/`, root));
-  const folders = new Map(categories.map(name => [name, {_id:id(`${pack}:folder:${name}`), name, type:"Item", sorting:"a"}]));
+  const category = doc => doc.flags?.[combat]?.bookGear?.example ? "Example Suits" : categoryOf(doc.type);
+  const usedCategories = pack === "power-armour" ? [...new Set(docs.map(category))] : categories;
+  const folders = new Map(usedCategories.map(name => [name, {_id:id(`${pack}:folder:${name}`), name, type:"Item", sorting:"a"}]));
   await mkdir(path,{recursive:true});
   const db = new ClassicLevel(path,{valueEncoding:"json"});
   try {
     await db.open();
-    await db.clear();
+    if (!append) await db.clear();
     const operations = macro ? docs.map(doc => ({type:"put",key:"!macros!"+doc._id,value:doc})) : docs.flatMap(doc => [
-      {type:"put",key:"!items!"+doc._id,value:{...doc,folder:folders.get(categoryOf(doc.type))._id,effects:doc.effects.map(entry=>entry._id)}},
+      {type:"put",key:"!items!"+doc._id,value:{...doc,folder:folders.get(category(doc))._id,effects:doc.effects.map(entry=>entry._id)}},
       ...doc.effects.map(entry=>({type:"put",key:`!items.effects!${doc._id}.${entry._id}`,value:entry}))
     ]);
     if (!macro) operations.push(...[...folders.values()].map(folder => ({type:"put",key:"!folders!"+folder._id,value:folder})));
@@ -323,11 +373,17 @@ async function writePack(pack, docs, macro = false) {
   } finally {await db.close();}
 }
 
-for (const [book,pack] of Object.entries(books)) await writePack(pack,buildBook(book,pack));
-await writePack("book-gear-macros", [{
+const [, , , , requestedPack] = process.argv;
+if (requestedPack && requestedPack !== "power-armour") throw new Error("Unknown standalone build target " + requestedPack);
+await writePack("power-armour", buildBook("Sci-Fi Gear Toolkit", "power-armour", powerArmourRows));
+if (!requestedPack) {
+  for (const [book,pack] of Object.entries(books)) await writePack(pack,buildBook(book,pack));
+  await writePack("book-gear-macros", [{
   _id:"bcGearStimpack01", name:"Stimpack Recovery", type:"script", scope:"global", img:icons.medicine, ownership:{default:1},
   command:`const patient = scope.targetActor ?? actor;
 if (!patient?.isOwner || !patient.system.wounds) return;
 const wounds = Number(patient.system.wounds.value);
 if (Number.isFinite(wounds) && wounds > 0) await patient.update({"system.wounds.value": wounds - 1});`
-}], true);
+  }], true);
+}
+await writePack("book-gear-macros", powerArmourMacros, true, true);

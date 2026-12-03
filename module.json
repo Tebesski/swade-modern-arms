@@ -70,6 +70,13 @@
          "system": "swade"
       },
       {
+         "name": "power-armour",
+         "label": "Power Armour",
+         "path": "packs/power-armour",
+         "type": "Item",
+         "system": "swade"
+      },
+      {
          "name": "ghost-ops",
          "label": "Savage Ghost Ops Equipment",
          "path": "packs/ghost-ops",
@@ -120,7 +127,7 @@
             {
                "name": "Sci-Fi Gear Toolkit",
                "sorting": "a",
-               "packs": ["scifi-toolkit"]
+               "packs": ["scifi-toolkit", "power-armour"]
             },
             {
                "name": "Savage Ghost Ops",
@@ -145,7 +152,7 @@
          ]
       }
    ],
-   "esmodules": ["scripts/redirects.mjs"],
+   "esmodules": ["scripts/redirects.mjs", "scripts/power-armour.mjs"],
    "url": "#{URL}#",
    "manifest": "#{MANIFEST}#",
    "download": "#{DOWNLOAD}#"

@@ -106,7 +106,7 @@ function activationProfile(name) {
   if (suppressor.test(name)) return "suppressor";
   if (/flashlight/.test(name)) return "flashlight";
   if (/laser[\s-]*(sight|pointer)/.test(name)) return "laser";
-  if (/night.?vision|thermal|envg|ir sight|infrared|multivision/.test(name)) return "optics";
+  if (/night.?vision|thermal|envg|ir sight|infrared|multivision|ultrasonics/.test(name)) return "optics";
   if (/bipod/.test(name)) return "bipod";
   if (/chem.stick|glowstick/.test(name)) return "chemlight";
   if (/shield|force wall/.test(name)) return "shield";
@@ -295,6 +295,7 @@ export function soundUpdates(item) {
       const key = kind + "." + state;
       if (profile === "flashlight" || profile === "laser") set(combat, key, inventorySound("flashlight"));
       else if (profile === "optics") set(combat, key, inventorySound(state === "on" ? "inv_nv_start" : "inv_nv_off"));
+      else if (profile === "electronics") assign(combat, key, sfx("toggles/charge-" + (state === "on" ? "on" : "off")));
       else assign(combat, key, sfx("toggles/" + profile + "-" + state));
     }
   };
