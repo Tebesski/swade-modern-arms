@@ -5080,5 +5080,313 @@
     "height": 1,
     "source": "https://assets.tarkov.dev/5c0e530286f7747fa1419862-512.webp",
     "art": "propital-regenerative-stimulant-injector"
+  },
+  "f0924600788ba921": {
+    "image": "assets/gear/power-armour/light-power-armour.webp",
+    "width": 3,
+    "height": 3,
+    "source": "https://images.fallout.wiki/7/7f/FO76_T-45_power_armor.png",
+    "art": "t45"
+  },
+  "9eab6fdbf0aaa09a": {
+    "image": "assets/gear/power-armour/medium-power-armour.webp",
+    "width": 3,
+    "height": 4,
+    "source": "https://images.fallout.wiki/c/c6/FO76_T-51_power_armor.png",
+    "art": "t51"
+  },
+  "b6c52d41814871f0": {
+    "image": "assets/gear/power-armour/heavy-power-armour.webp",
+    "width": 4,
+    "height": 4,
+    "source": "https://images.fallout.wiki/thumb/6/6b/F76WL_T65_Power_Armor.png/431px-F76WL_T65_Power_Armor.png",
+    "art": "t65"
+  },
+  "2325efd5970a92c6": {
+    "image": "assets/gear/power-armour/cargo-lifter.webp",
+    "width": 3,
+    "height": 3,
+    "source": "https://images.fallout.wiki/thumb/5/5a/FO76_Excavator_power_armor.png/442px-FO76_Excavator_power_armor.png",
+    "art": "excavator"
+  },
+  "0cba496384e941dd": {
+    "image": "assets/gear/power-armour/nightwalker.webp",
+    "width": 3,
+    "height": 4,
+    "source": "https://images.fallout.wiki/e/e4/FO76_pa_hellcat.png",
+    "art": "hellcat"
+  },
+  "6d5e4bf562655508": {
+    "image": "assets/gear/power-armour/riot-armour.webp",
+    "width": 3,
+    "height": 3,
+    "source": "https://images.fallout.wiki/f/fa/Fallout_76_Union_Power_Armor.png",
+    "art": "union"
+  },
+  "25adcf4c280dfcac": {
+    "image": "assets/gear/power-armour/porcupine.webp",
+    "width": 3,
+    "height": 4,
+    "source": "https://images.fallout.wiki/a/a7/FO76_Raider_power_armor.png",
+    "art": "raider-hi"
+  },
+  "55f93078c48cc2cf": {
+    "image": "assets/gear/power-armour/infantry-assault-suit.webp",
+    "width": 4,
+    "height": 4,
+    "source": "https://images.fallout.wiki/4/4c/FO76_T-60_power_armor.png",
+    "art": "t60"
+  },
+  "3a7f9dde5671877f": {
+    "image": "assets/gear/power-armour/marine-space-boarding-armour.webp",
+    "width": 3,
+    "height": 4,
+    "source": "https://images.fallout.wiki/0/04/FO76_Ultracite_power_armor.png",
+    "art": "ultracite"
+  },
+  "50a9f78b616041c6": {
+    "image": "assets/gear/power-armour/scout-armour.webp",
+    "width": 3,
+    "height": 3,
+    "source": "https://images.fallout.wiki/3/3f/FO76NW_Strangler_Heart_PA.png",
+    "art": "strangler"
+  },
+  "29d078ed4219af63": {
+    "image": "assets/gear/power-armour/longstride.webp",
+    "width": 3,
+    "height": 3,
+    "source": "https://images.fallout.wiki/1/15/FO4_Power_Armor_Frame.png",
+    "art": "frame"
+  },
+  "e8ecdcf6bee8e2b6": {
+    "image": "assets/gear/power-armour/cleanser.webp",
+    "width": 3,
+    "height": 4,
+    "source": "https://images.fallout.wiki/d/d7/FO76_X-01_power_armor.png",
+    "art": "x01"
+  },
+  "6bb614784e42f655": {
+    "image": "assets/gear/power-armour/power-armour-battery.webp",
+    "width": 1,
+    "height": 1,
+    "source": "https://images.fallout.wiki/2/2f/Fo4_fusion_core.png",
+    "art": "core"
+  },
+  "32382d04427802c6": {
+    "image": "assets/gear/power-armour/flechette-mg.webp",
+    "width": 3,
+    "height": 1,
+    "source": "https://images.fallout.wiki/6/6f/Railway_rifle_%28Fallout_4%29.png",
+    "art": "railway"
+  },
+  "e0ca57705cec2bd7": {
+    "image": "assets/gear/power-armour/foam-gun.webp",
+    "width": 3,
+    "height": 1,
+    "source": "https://images.fallout.wiki/8/88/Syringer.png",
+    "art": "syringer"
+  },
+  "88960413c3a5cd23": {
+    "image": "assets/gear/power-armour/minigun.webp",
+    "width": 3,
+    "height": 1,
+    "source": "https://images.fallout.wiki/5/50/Fallout4_Minigun.png",
+    "art": "minigun"
+  },
+  "e1038e14fa1b3a58": {
+    "image": "assets/gear/power-armour/laser-cannon.webp",
+    "width": 3,
+    "height": 1,
+    "source": "https://images.fallout.wiki/2/2e/Gatling_laser_%28Fallout_4%29.png",
+    "art": "laser"
+  },
+  "dbbdada2cf752d31": {
+    "image": "assets/gear/power-armour/flechette-mg-magazine.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://raw.githubusercontent.com/pubg/api-assets/master/Assets/Item/Attachment/Item_Attach_Weapon_Magazine_Extended_DrumMagazine.png",
+    "art": "drum"
+  },
+  "89f6c194bea343ff": {
+    "image": "assets/gear/power-armour/foam-gun-canister.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://images.fallout.wiki/b/ba/Fo4_flamer_fuel.png",
+    "art": "fallout-foam"
+  },
+  "f84b58494dcea669": {
+    "image": "assets/gear/power-armour/minigun-feed-pack.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://images.fallout.wiki/7/74/Fo4_5mm_round.png",
+    "art": "5mm"
+  },
+  "c2ae07e303885b94": {
+    "image": "assets/gear/power-armour/laser-cannon-cell.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://images.fallout.wiki/1/15/Fusion_cell.png",
+    "art": "cell"
+  },
+  "c25b2de27782a6ca": {
+    "image": "assets/gear/power-armour/arm-servos.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://images.fallout.wiki/3/3b/FO76_T-45_arm.png",
+    "art": "t45arm-hi"
+  },
+  "c1fac92356c1d8b3": {
+    "image": "assets/gear/power-armour/improved-arm-servos.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://images.fallout.wiki/d/da/FO76_T-60_arm.png",
+    "art": "t60arm"
+  },
+  "080b21453e1f8157": {
+    "image": "assets/gear/power-armour/armour-panels.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://images.fallout.wiki/7/7e/FO76_T-51_torso.png",
+    "art": "t51torso"
+  },
+  "8c29135abede3d0a": {
+    "image": "assets/gear/power-armour/autodoc.webp",
+    "width": 1,
+    "height": 1,
+    "source": "https://images.fallout.wiki/e/e7/Fallout4_Stimpak.png",
+    "art": "stimpak"
+  },
+  "c743e22d5470c45d": {
+    "image": "assets/gear/power-armour/chameleon-circuitry.webp",
+    "width": 1,
+    "height": 1,
+    "source": "https://files.facepunch.com/rust/item/techparts_512.png",
+    "art": "tech-kit-alt"
+  },
+  "e69a6b3442ecce80": {
+    "image": "assets/gear/power-armour/enhanced-comm-unit.webp",
+    "width": 1,
+    "height": 1,
+    "source": "https://files.facepunch.com/rust/item/electric.rf.broadcaster_512.png",
+    "art": "radio"
+  },
+  "33cff962a43fdfa7": {
+    "image": "assets/gear/power-armour/enhanced-sensors.webp",
+    "width": 1,
+    "height": 1,
+    "source": "https://assets.tarkov.dev/5a1eaa87fcdbcb001865f75e-512.webp",
+    "art": "optics"
+  },
+  "4394a64cfaf146d5": {
+    "image": "assets/gear/power-armour/enhanced-power-unit.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://files.facepunch.com/rust/item/electric.battery.rechargable.medium_512.png",
+    "art": "powerunit"
+  },
+  "f44e21b8f471ba06": {
+    "image": "assets/gear/power-armour/flechette-pack.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://files.facepunch.com/rust/item/ammo.rifle.hv_512.png",
+    "art": "feed"
+  },
+  "ffa6046941092713": {
+    "image": "assets/gear/power-armour/jump-rockets.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://images.fallout.wiki/8/8e/Score_s10_powerarmor_union_jetpack_l.webp",
+    "art": "union-jet"
+  },
+  "c77ac1aec2b6626a": {
+    "image": "assets/gear/power-armour/leg-servos.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://images.fallout.wiki/5/56/FO76_T-45_leg.png",
+    "art": "t45leg"
+  },
+  "1f701f90d60a3385": {
+    "image": "assets/gear/power-armour/magnetic-grapples.webp",
+    "width": 1,
+    "height": 1,
+    "source": "https://images.fallout.wiki/f/ff/Fo4_high_powered_magnet.png",
+    "art": "fallout-magnet"
+  },
+  "4321699461d628a1": {
+    "image": "assets/gear/power-armour/mule-pack.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://raw.githubusercontent.com/pubg/api-assets/master/Assets/Item/Equipment/Backpack/Item_Back_F_02_Lv2_C.png",
+    "art": "field-pack"
+  },
+  "60a57d1bcd3c2ade": {
+    "image": "assets/gear/power-armour/propulsion-jets-space.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://images.fallout.wiki/a/a4/Atx_skin_powerarmor_jetpack_vertibird_l.webp",
+    "art": "spacejets"
+  },
+  "5632d4fd8cc8bfcc": {
+    "image": "assets/gear/power-armour/propulsion-jets-underwater.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://files.facepunch.com/rust/item/diving.tank_512.png",
+    "art": "underwaterjets"
+  },
+  "7f94573baf9563ac": {
+    "image": "assets/gear/power-armour/self-sealing.webp",
+    "width": 2,
+    "height": 1,
+    "source": "https://assets.tarkov.dev/590c595c86f7747884343ad7-512.webp",
+    "art": "pressure-filter"
+  },
+  "56902064c0e41ada": {
+    "image": "assets/gear/power-armour/stealth-circuits.webp",
+    "width": 1,
+    "height": 1,
+    "source": "https://assets.tarkov.dev/62a0a16d0b9d3c46de5b6e97-512.webp",
+    "art": "chip"
+  },
+  "d0767d53f4918224": {
+    "image": "assets/gear/power-armour/targeting-computer.webp",
+    "width": 1,
+    "height": 1,
+    "source": "https://files.facepunch.com/rust/item/targeting.computer_512.png",
+    "art": "tracking-pc"
+  },
+  "dde334b39d280a4d": {
+    "image": "assets/gear/power-armour/improved-targeting-computer.webp",
+    "width": 1,
+    "height": 1,
+    "source": "https://images.fallout.wiki/7/7f/Military_grade_circuit_board.png",
+    "art": "board"
+  },
+  "56b4b43dbec87b0f": {
+    "image": "assets/gear/power-armour/ultrasonics.webp",
+    "width": 1,
+    "height": 1,
+    "source": "https://files.facepunch.com/rust/item/electric.hbhfsensor_512.png",
+    "art": "rust-sensor"
+  },
+  "b1ba8344a7825425": {
+    "image": "assets/gear/power-armour/weapon-mount.webp",
+    "width": 1,
+    "height": 1,
+    "source": "https://files.facepunch.com/rust/item/weapon.mod.lasersight_512.png",
+    "art": "laser-mount"
+  },
+  "b8bc659b23ec78b0": {
+    "image": "assets/gear/power-armour/foam-snared.webp",
+    "width": 1,
+    "height": 1,
+    "source": "https://files.facepunch.com/rust/item/glue_512.png",
+    "art": "foam-snared"
+  },
+  "069f6b6eec139e27": {
+    "image": "assets/gear/power-armour/foam-immobilised.webp",
+    "width": 1,
+    "height": 1,
+    "source": "https://files.facepunch.com/rust/item/lowgradefuel_512.png",
+    "art": "foam-held"
   }
 }

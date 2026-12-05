@@ -22,6 +22,10 @@
          {
             "id": "swade-better-combat",
             "type": "module"
+         },
+         {
+            "id": "swade-grid-inventory",
+            "type": "module"
          }
       ],
       "recommends": [
@@ -38,10 +42,6 @@
             "type": "module"
          },
          {
-            "id": "swade-grid-inventory",
-            "type": "module"
-         },
-         {
             "id": "swade-better-money",
             "type": "module"
          }
@@ -49,9 +49,9 @@
    },
    "packs": [
       {
-         "name": "modern-ops",
-         "label": "Modern Ops Equipment",
-         "path": "packs/modern-ops",
+         "name": "modern-arms",
+         "label": "Modern Arms",
+         "path": "packs/modern-arms",
          "type": "Item",
          "system": "swade"
       },
@@ -77,34 +77,6 @@
          "system": "swade"
       },
       {
-         "name": "ghost-ops",
-         "label": "Savage Ghost Ops Equipment",
-         "path": "packs/ghost-ops",
-         "type": "Item",
-         "system": "swade"
-      },
-      {
-         "name": "ghost-ops-second-strike",
-         "label": "Savage Ghost Ops Second Strike Equipment",
-         "path": "packs/ghost-ops-second-strike",
-         "type": "Item",
-         "system": "swade"
-      },
-      {
-         "name": "titan-effect",
-         "label": "Titan Effect Equipment",
-         "path": "packs/titan-effect",
-         "type": "Item",
-         "system": "swade"
-      },
-      {
-         "name": "agents-of-oblivion",
-         "label": "Agents of Oblivion Equipment",
-         "path": "packs/agents-of-oblivion",
-         "type": "Item",
-         "system": "swade"
-      },
-      {
          "name": "book-gear-macros",
          "label": "Book Gear Macros",
          "path": "packs/book-gear-macros",
@@ -116,43 +88,33 @@
       {
          "name": "SWADE Modern Arms",
          "sorting": "a",
-         "packs": ["book-gear-macros"],
+         "packs": [
+            "modern-arms",
+            "book-gear-macros"
+         ],
          "folders": [
-            { "name": "Modern Ops", "sorting": "a", "packs": ["modern-ops"] },
             {
                "name": "Sci-Fi Companion",
                "sorting": "a",
-               "packs": ["scifi-companion"]
+               "packs": [
+                  "scifi-companion"
+               ]
             },
             {
                "name": "Sci-Fi Gear Toolkit",
                "sorting": "a",
-               "packs": ["scifi-toolkit", "power-armour"]
-            },
-            {
-               "name": "Savage Ghost Ops",
-               "sorting": "a",
-               "packs": ["ghost-ops"]
-            },
-            {
-               "name": "Savage Ghost Ops Second Strike",
-               "sorting": "a",
-               "packs": ["ghost-ops-second-strike"]
-            },
-            {
-               "name": "Titan Effect",
-               "sorting": "a",
-               "packs": ["titan-effect"]
-            },
-            {
-               "name": "Agents of Oblivion",
-               "sorting": "a",
-               "packs": ["agents-of-oblivion"]
+               "packs": [
+                  "scifi-toolkit",
+                  "power-armour"
+               ]
             }
          ]
       }
    ],
-   "esmodules": ["scripts/redirects.mjs", "scripts/power-armour.mjs"],
+   "esmodules": [
+      "scripts/redirects.mjs",
+      "scripts/power-armour.mjs"
+   ],
    "url": "#{URL}#",
    "manifest": "#{MANIFEST}#",
    "download": "#{DOWNLOAD}#"

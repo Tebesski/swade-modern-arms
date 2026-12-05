@@ -1,4 +1,4 @@
-
+import {insurgencySoundUpdates} from "./insurgency-sounds.mjs";
 const combat = "swade-better-combat";
 const grid = "swade-grid-inventory";
 const usable = "swade-better-usables";
@@ -341,7 +341,7 @@ export function soundUpdates(item) {
       system: {path: sfx("templates/" + templateProfile(name)), volume: 0.8, loop: false}
     }];
   }
-  return updates;
+  return {...updates, ...insurgencySoundUpdates(item, updates)};
 }
 
 export function applyBookSounds(item, updates = soundUpdates(item)) {

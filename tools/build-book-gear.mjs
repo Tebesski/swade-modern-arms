@@ -7,6 +7,7 @@ import {describeBookItem, itemText} from "./gear/descriptions.mjs";
 import {applyPackArtwork} from "./gear/artwork.mjs";
 import {applyBookSounds} from "../scripts/book-sounds.mjs";
 import {powerArmourMacros, powerArmourRows} from "./gear/power-armour.mjs";
+import {applyCinematicFittings} from "./gear/cinematic-fittings.mjs";
 
 const require = createRequire(import.meta.url);
 const {ClassicLevel} = require(process.argv[2] ?? "classic-level");
@@ -85,7 +86,7 @@ function effect(doc, row, definition, suffix) {
     transfer:!!definition.transfer, disabled:false, showIcon:2,
     duration:definition.duration ?? {}, statuses:definition.statuses ?? [],
     system:{changes:definition.changes ?? []}, flags:{...definition.flags,
-      ...(row.kind === "attachment" && {[combat]:{attachmentEffectSource:{}}})}};
+      ...(row.kind === "attachment" && {[combat]:{attachmentEffectSource:{}, ...definition.flags?.[combat]}})}};
 }
 function action(name, resourcesUsed, extra = {}) {
   return {name,type:"trait",dice:1,resourcesUsed,override:"",modifier:"",macroActor:"default",...extra};
@@ -163,6 +164,7 @@ function ammo(doc, row, pack) {
   Object.assign(doc.system,{ammoCode:code,subtype,quantity:row.quantity ?? 1,destroyWhenEmpty:row.destroyWhenEmpty ?? true});
   if (subtype !== "loose") doc.system.charges = {hasCharges:true,charges:[{id:"book0001",name:row.chargeLabel ?? "Rounds",value:count,max:count,
     rechargeType:"finite"}]};
+  if (row.bulkPer) doc.flags[inventory].item.bulk.per = row.bulkPer;
   const supply = {kind:subtype === "charge" ? "pack" : "ammo",code,...row.supply};
   if (row.damageOverride) supply.damageOverride = formula(row.damageOverride);
   doc.flags[combat].supply = supply;
@@ -351,7 +353,7 @@ const categoryOf = type => ({gear:"Equipment", armor:"Armour", shield:"Armour", 
 
 async function writePack(pack, docs, macro = false, append = false) {
   applyPackArtwork(docs);
-  if (!macro) docs.forEach(doc => applyBookSounds(doc));
+  if (!macro) docs.forEach(doc => applyBookSounds(applyCinematicFittings(doc)));
   const root = process.argv[3] ? pathToFileURL(process.argv[3] + "/") : new URL("../packs/", import.meta.url);
   const path = fileURLToPath(new URL(`${pack}/`, root));
   const category = doc => doc.flags?.[combat]?.bookGear?.example ? "Example Suits" : categoryOf(doc.type);
@@ -375,6 +377,11 @@ async function writePack(pack, docs, macro = false, append = false) {
 
 const [, , , , requestedPack] = process.argv;
 if (requestedPack && requestedPack !== "power-armour") throw new Error("Unknown standalone build target " + requestedPack);
+if (!requestedPack && !process.argv[3]) {
+  const manifest = JSON.parse(await readFile(new URL("../module.json", import.meta.url), "utf8"));
+  if (manifest.packs.some(pack => pack.name === "modern-arms"))
+    throw new Error("Pass a separate output directory to rebuild the source-book packs.");
+}
 await writePack("power-armour", buildBook("Sci-Fi Gear Toolkit", "power-armour", powerArmourRows));
 if (!requestedPack) {
   for (const [book,pack] of Object.entries(books)) await writePack(pack,buildBook(book,pack));

@@ -1,0 +1,10 @@
+# Cinematic previews
+
+- [MP5 A2 by Gintoki1234](https://gintoki1234.itch.io/mp5-a2), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Converted to GLB with resized textures and the loose cartridge meshes omitted.
+- The G36C uses [Darkstorn and Twinke Masta's G36C](https://gamebanana.com/models/4566), with the separate optic and suppressor omitted for this personal compendium. The AKS-74U comes from [Nekis5_3D](https://nekis5-3d.itch.io/free-aksu-pack-optimized-low-poly-aks-74u-model-for-fpsmodding). The MP5SD uses [Valve's Counter-Strike 2 Workshop geometry](https://www.counter-strike.net/workshop/workshopresources).
+- The other model-specific firearms are from [RetroFleshed Arsenal](https://retrofleshed.itch.io/arsenal-128-free-3d-guns). The publisher discloses AI assistance. See `tools/gear/verified-media.json` for per-model and icon sources.
+- Spacesuit uses [Kenney’s Space Kit](https://kenney.nl/assets/space-kit), obtained from the [shooter asset library](https://github.com/Touhid-HZ/shooter-asset-library). Earlier CC0 weapon models from [Quaternius](https://quaternius.itch.io/50-lowpoly-guns) and [Kenney](https://kenney.nl/assets/weapon-pack) remain available to existing imported items.
+- The military helmet uses [Combat Helmet by hc / hackcraft.de](https://opengameart.org/content/combat-helmet) under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), converted to GLB. The [ballistic shield](https://opengameart.org/content/ballistic-shield) and [riot shield](https://opengameart.org/content/riot-shield) are CC0 models converted to GLB.
+- The tactical vest, gloves, and pads are separated from Shuriken Studio’s [Arena Tactical Gear](https://shuriken.studio/models/items/arena-tactical-gear). These AI-assisted stand-ins use the [Shuriken project-use license](https://shuriken.studio/legal/models).
+- Power-armour entries share the CC0 [Sci-Fi Power Armor](https://mint.gg/free-3d-models/sci-fi-power-armor) stand-in from Mint.
+- The [Energy Sword by ova Xen](https://opengameart.org/content/energy-sword) and [Composite Bow](https://opengameart.org/content/low-poly-composite-bow) use CC0.

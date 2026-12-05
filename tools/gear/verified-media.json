@@ -1,0 +1,1441 @@
+{
+  "weapons": {
+    "mp5": "assets/models/verified/mp5.glb",
+    "h&k mp5": "assets/models/verified/mp5.glb",
+    "hk mp5sd (9mm)": "assets/models/verified/mp5sd.glb",
+    "h&k g36c": "assets/models/verified/g36c.glb",
+    "ak-74su": "assets/models/verified/aks74u.glb",
+    "aks-74u (5.45)": "assets/models/verified/aks74u.glb",
+    "ak-47": "assets/models/verified/ak47.glb",
+    "browning hi power": "assets/models/verified/hi-power.glb",
+    "92fs": "assets/models/verified/beretta-92fs.glb",
+    "m9": "assets/models/verified/beretta-92fs.glb",
+    "m9/9mm pistol": "assets/models/verified/beretta-92fs.glb",
+    "fn57": "assets/models/verified/fiveseven.glb",
+    "fn five-seven (5.7x28mm)": "assets/models/verified/fiveseven.glb",
+    "p226": "assets/models/verified/p226.glb",
+    "sig sauer p226": "assets/models/verified/p226.glb",
+    "sig sauer p226 (9mm)": "assets/models/verified/p226.glb",
+    "m1911": "assets/models/verified/m1911.glb",
+    "g18": "assets/models/verified/glock-18.glb",
+    "glock 18 (9mm)": "assets/models/verified/glock-18.glb",
+    "tmp": "assets/models/verified/steyr-tmp.glb",
+    "mp7": "assets/models/verified/mp7.glb",
+    "mp-7": "assets/models/verified/mp7.glb",
+    "uzi": "assets/models/verified/uzi.glb",
+    "kriss vector (.45)": "assets/models/verified/kriss-vector.glb",
+    "sig mpx (9mm)": "assets/models/verified/sig-mpx.glb",
+    "h&k g3": "assets/models/verified/hk-g3a3.glb",
+    "mk14": "assets/models/verified/mk14.glb",
+    "mk17": "assets/models/verified/scar-h.glb",
+    "fn scar-h (7.62)": "assets/models/verified/scar-h.glb",
+    "scar-l": "assets/models/verified/scar-l.glb",
+    "scar l": "assets/models/verified/scar-l.glb",
+    "sr25": "assets/models/verified/sr25.glb",
+    "m110": "assets/models/verified/sr25.glb",
+    "svd": "assets/models/verified/svd.glb",
+    "dragunov svd": "assets/models/verified/svd.glb",
+    "vss vintorez": "assets/models/verified/vss.glb",
+    "vss vintorez (9x39mm)": "assets/models/verified/vss.glb",
+    "pkm": "assets/models/verified/pkm.glb",
+    "rpk-74": "assets/models/verified/rpk-74.glb",
+    "m249 saw/minimi": "assets/models/verified/m249.glb",
+    "m60/m240": "assets/models/verified/m60.glb",
+    "minigun": "assets/models/verified/minigun.glb",
+    "accuracy international awm (.338)": "assets/models/verified/awm.glb",
+    "m82": "assets/models/verified/barrett-m82a1.glb",
+    "barrett m82 (.50)": "assets/models/verified/barrett-m82a1.glb",
+    "barrett m82a1": "assets/models/verified/barrett-m82a1.glb",
+    "m82a1 barrett": "assets/models/verified/barrett-m82a1.glb",
+    "m24": "assets/models/verified/remington-m24.glb",
+    "remington m24": "assets/models/verified/remington-m24.glb",
+    "auto assault-12 (12 gauge)": "assets/models/verified/aa12.glb",
+    "benelli m4": "assets/models/verified/benelli-m4.glb",
+    "benelli m4 (12 gauge)": "assets/models/verified/benelli-m4.glb",
+    "spas 12": "assets/models/verified/spas12.glb",
+    "m870": "assets/models/verified/remington-870.glb",
+    "r870": "assets/models/verified/remington-870.glb",
+    "remington m870": "assets/models/verified/remington-870.glb",
+    "m870/m3 shotgun": "assets/models/verified/remington-870.glb",
+    "famas": "assets/models/verified/famas.glb",
+    "fn p90 (5.7x28mm)": "assets/models/verified/p90.glb",
+    "steyr aug": "assets/models/verified/aug-a3.glb",
+    "compound bow": "assets/models/compound-bow.glb",
+    "energy sword": "assets/models/energy-sword.glb",
+    "entrenching tool": "assets/models/entrenching-tool.glb",
+    "m4": "modules/swade-better-combat/assets/models/m4a1.glb",
+    "m4a1": "modules/swade-better-combat/assets/models/m4a1.glb"
+  },
+  "icons": {
+    "118a8a33bcd27419": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "13fbb5add07e5b28": {
+      "image": "assets/gear/verified/rpk-74.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "rpk-74"
+    },
+    "18955eb122a0d945": {
+      "image": "assets/gear/verified/eft-57dc2fa62459775949412633.webp",
+      "source": "https://assets.tarkov.dev/57dc2fa62459775949412633-512.webp",
+      "art": "kalashnikov-aks-74u-545x39-assault-rifle"
+    },
+    "1cffc5d0b804031c": {
+      "image": "assets/gear/verified/barrett-m82a1.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "barrett-m82a1"
+    },
+    "269be16b291379b2": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "323416e4803293d0": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "35aeccc12bd4eb21": {
+      "image": "assets/gear/verified/eft-62e7c98b550c8218d602cbb4.webp",
+      "source": "https://assets.tarkov.dev/62e7c98b550c8218d602cbb4-512.webp",
+      "art": "steyr-aug-556x45-30-round-magazine"
+    },
+    "3845a0816cd13a78": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "39647c357fb14d6b": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "45db8959d136747f": {
+      "image": "assets/gear/verified/m249.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "m249"
+    },
+    "490d35fcea1c8de0": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "5369764b79804f05": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "55b683b6a3f80447": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "5a6cbc639e4df43b": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "62089f1bbd0fb95c": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "62a2e78f757b5426": {
+      "image": "assets/gear/verified/eft-62307b7b10d2321fa8741921.webp",
+      "source": "https://assets.tarkov.dev/62307b7b10d2321fa8741921-512.webp",
+      "art": "hk-g36-556x45-30-round-magazine"
+    },
+    "67ccf07243d473c1": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "6807bb24b4fa8a2c": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "6cae77bf1f7a3c69": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "72739348268aec47": {
+      "image": "assets/gear/verified/eft-62307b7b10d2321fa8741921.webp",
+      "source": "https://assets.tarkov.dev/62307b7b10d2321fa8741921-512.webp",
+      "art": "hk-g36-556x45-30-round-magazine"
+    },
+    "75c4c56b0f99b7da": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "790dd0c95a4c3758": {
+      "image": "assets/gear/refined-rocket-launcher.webp",
+      "source": "Existing category artwork",
+      "art": "refined-rocket-launcher"
+    },
+    "7e1f65df2722e0ac": {
+      "image": "assets/gear/verified/svd.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "svd"
+    },
+    "7f26b2162a199f40": {
+      "image": "assets/gear/gi-sbed-chaingun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-sbed-chaingun"
+    },
+    "81141d577b8136e8": {
+      "image": "assets/gear/gi-sbed-grenade.webp",
+      "source": "Existing category artwork",
+      "art": "gi-sbed-grenade"
+    },
+    "834b1c42fe7af418": {
+      "image": "assets/gear/verified/akmsu.webp",
+      "source": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/akmsu-2/",
+      "art": "akmsu"
+    },
+    "88ea301813f52ec6": {
+      "image": "assets/gear/verified/famas.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "famas"
+    },
+    "acb0ef79c3bdadc2": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "aef0b4e58ea30916": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "ba173808371e6ad7": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "baded289c7074537": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "baef0723e11f67d3": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "bb0b7f8b608b5c19": {
+      "image": "assets/gear/verified/hk-g3a3.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "hk-g3a3"
+    },
+    "bb36bdcb6d37220d": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "bd4613ef05d3671c": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "d271934854dca0bd": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "d6b67c5e8a66cfe8": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "d7daec445ef36a70": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "d8cf9ed0b22944b3": {
+      "image": "assets/gear/verified/beretta-92fs.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "beretta-92fs"
+    },
+    "da83180be1cfa3ea": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "e710716570a6c639": {
+      "image": "assets/gear/verified/eft-65118f531b90b4fc77015083.webp",
+      "source": "https://assets.tarkov.dev/65118f531b90b4fc77015083-512.webp",
+      "art": "vssval-9x39-30-round-magazine"
+    },
+    "e922cf5ee744aeb9": {
+      "image": "assets/gear/verified/g36c.webp",
+      "source": "https://gamebanana.com/models/4566",
+      "art": "g36c"
+    },
+    "eb1d0234457a964e": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "192a8131fd9da4a2": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "3e30042dee32fbfe": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "43698365a6bb6c23": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "5df130366284dbda": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "66025874293e9791": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "7c5d4053811cbc5f": {
+      "image": "assets/gear/gi-sbed-grenade.webp",
+      "source": "Existing category artwork",
+      "art": "gi-sbed-grenade"
+    },
+    "8107254cf68281ab": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "a8a784103c595fa7": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "a8dccdb409513834": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "b2c72a2f49f56db2": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "b884347a0276b286": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "d8ad4e6d268c7387": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "daea9d1a2dcd9fe1": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "e11f16a2b7e1732d": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "040922dde47f87ce": {
+      "image": "assets/gear/gi-lorc-armor-vest.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-armor-vest"
+    },
+    "0c15c4bf9a0d16c9": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "279e1873ba41f99c": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "4854be414151a2de": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "600407b986b991c7": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "6b3853526fe31a73": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "7dca5ec3224eadc9": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "9af83e9440069b70": {
+      "image": "assets/gear/gi-lorc-armor-vest.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-armor-vest"
+    },
+    "d958f1b31b11dbf3": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "f9cb41ba482657e2": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "f9ecea4075be620d": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "00f0b23c6dea20ec": {
+      "image": "assets/gear/verified/eft-584148a524597759eb357a44.webp",
+      "source": "https://assets.tarkov.dev/584148a524597759eb357a44-512.webp",
+      "art": "yarygin-mp-443-grach-9x19-pistol-default"
+    },
+    "0853175c011d8841": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "093c1465a4f07f1e": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "1521cb7aa92ee94b": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "16749a6006a11e10": {
+      "image": "assets/gear/gi-delapouite-shotgun-rounds.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-shotgun-rounds"
+    },
+    "1aaaceb0f9d9dcbc": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "233812b45fd6ce68": {
+      "image": "assets/gear/gi-delapouite-shotgun-rounds.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-shotgun-rounds"
+    },
+    "29528c23468567e8": {
+      "image": "assets/gear/verified/eft-5926c3b286f774640d189b6b.webp",
+      "source": "https://assets.tarkov.dev/5926c3b286f774640d189b6b-512.webp",
+      "art": "hk-mp5-9x19-30-round-magazine"
+    },
+    "29ee2dfe667d6e60": {
+      "image": "assets/gear/gi-delapouite-shotgun-rounds.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-shotgun-rounds"
+    },
+    "2a8cdcf1d24c0922": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "2dd86ec063b73feb": {
+      "image": "assets/gear/verified/eft-62e7c98b550c8218d602cbb4.webp",
+      "source": "https://assets.tarkov.dev/62e7c98b550c8218d602cbb4-512.webp",
+      "art": "steyr-aug-556x45-30-round-magazine"
+    },
+    "2dfaba48132bbefd": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "2e19041fb0a2d9bc": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "2f6a25a62acc23f0": {
+      "image": "assets/gear/verified/eft-5a718b548dc32e000d46d262.webp",
+      "source": "https://assets.tarkov.dev/5a718b548dc32e000d46d262-512.webp",
+      "art": "glock-9x19-17-round-magazine"
+    },
+    "39f8a9f2a68f200c": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "3a5149d459eb1ad3": {
+      "image": "assets/gear/verified/svd.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "svd"
+    },
+    "50ae80e9e28ca54f": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "514b2a40c038797b": {
+      "image": "assets/gear/verified/eft-669927203c4fda6471005cbe.webp",
+      "source": "https://assets.tarkov.dev/669927203c4fda6471005cbe-512.webp",
+      "art": "uzi-9x19-32-round-magazine"
+    },
+    "54523149ba049d6f": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "5ce9ef9c1a98af3f": {
+      "image": "assets/gear/verified/eft-5d3eb5eca4b9363b1f22f8e4.webp",
+      "source": "https://assets.tarkov.dev/5d3eb5eca4b9363b1f22f8e4-512.webp",
+      "art": "fn-five-seven-57x28-20-round-magazine"
+    },
+    "613511bc3daed5ac": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "6409d924211fb5db": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "6a2b89755598da58": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "6a7c4ec1c941f69f": {
+      "image": "assets/gear/verified/eft-5ba2657ed4351e0035628ff2.webp",
+      "source": "https://assets.tarkov.dev/5ba2657ed4351e0035628ff2-512.webp",
+      "art": "hk-mp7-46x30-30-round-magazine"
+    },
+    "6fabda25124b3a36": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "7dd7c8ee106b8428": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "8b101ffe5f9c87c1": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "9221d8bbc212b74e": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "9a9f02728609ec52": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "9b8bf4b1ce7886ef": {
+      "image": "assets/gear/verified/beretta-92fs.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "beretta-92fs"
+    },
+    "a0deed71e1511543": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "a10e7063c7a68692": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "a41e0d694322de4a": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "abcc3af42273ae88": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "acb7a031b50ad204": {
+      "image": "assets/gear/verified/steyr-tmp.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "steyr-tmp"
+    },
+    "b2bd1d0104973fa1": {
+      "image": "assets/gear/gi-lorc-armor-vest.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-armor-vest"
+    },
+    "b300c0626a087992": {
+      "image": "assets/gear/verified/beretta-92fs.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "beretta-92fs"
+    },
+    "b996d3ab69db956a": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "bdb33b84a32730c8": {
+      "image": "assets/gear/verified/barrett-m82a1.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "barrett-m82a1"
+    },
+    "c03fb0391257c2b6": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "c107fd41d9d23d7c": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "c3630731fa18a47f": {
+      "image": "assets/gear/verified/eft-5c471c442e221602b542a6f8.webp",
+      "source": "https://assets.tarkov.dev/5c471c442e221602b542a6f8-512.webp",
+      "art": "svd-762x54r-10-round-magazine"
+    },
+    "c4aabbd0275238d6": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "ca6074b028e36d12": {
+      "image": "assets/gear/verified/eft-56d59948d2720bb7418b4582.webp",
+      "source": "https://assets.tarkov.dev/56d59948d2720bb7418b4582-512.webp",
+      "art": "p226-9x19-15-round-magazine"
+    },
+    "cef5772fc14630a5": {
+      "image": "assets/gear/gi-lorc-armor-vest.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-armor-vest"
+    },
+    "cf7a18fdec168fa4": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "cf809235a4e6bd78": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "d12cb97fb0216b1a": {
+      "image": "assets/gear/verified/eft-59411aa786f7747aeb37f9a5.webp",
+      "source": "https://assets.tarkov.dev/59411aa786f7747aeb37f9a5-512.webp",
+      "art": "hk-mp5-9x19-submachine-gun-navy-3-round-burst-default"
+    },
+    "d53f7ee17caec15f": {
+      "image": "assets/gear/verified/eft-5e81c4ca763d9f754677befa.webp",
+      "source": "https://assets.tarkov.dev/5e81c4ca763d9f754677befa-512.webp",
+      "art": "m1911a1-45-acp-7-round-magazine"
+    },
+    "d7e670d3d66058ad": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "db8d30502d6be6c9": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "dd1abea5f42bdf76": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "df46c48e3ba3cc1b": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "e5af0ea5e6a0e23a": {
+      "image": "assets/gear/verified/remington-m24.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "remington-m24"
+    },
+    "e66f4ed2f1cc8a89": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "ec8f5c486b5b23e5": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "f521d2bb41e2b210": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "fe817245128c1960": {
+      "image": "assets/gear/verified/eft-62307b7b10d2321fa8741921.webp",
+      "source": "https://assets.tarkov.dev/62307b7b10d2321fa8741921-512.webp",
+      "art": "hk-g36-556x45-30-round-magazine"
+    },
+    "0727808acf3827e3": {
+      "image": "assets/gear/gi-sbed-chaingun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-sbed-chaingun"
+    },
+    "08fd33d010c77359": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "0fb2cf10f48c9276": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "10cc1bcebd8355e7": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "165feabbcfa05d08": {
+      "image": "assets/gear/refined-optics.webp",
+      "source": "Existing category artwork",
+      "art": "refined-optics"
+    },
+    "1e902beb2d35d9cb": {
+      "image": "assets/gear/verified/eft-59411aa786f7747aeb37f9a5.webp",
+      "source": "https://assets.tarkov.dev/59411aa786f7747aeb37f9a5-512.webp",
+      "art": "hk-mp5-9x19-submachine-gun-navy-3-round-burst-default"
+    },
+    "1fc5eed82f662f9c": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "22e7ef7083fb2195": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "28ea4d8630ddd1b3": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "2c4142058fe6f844": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "30e2fba74e352423": {
+      "image": "assets/gear/refined-precise-parts.webp",
+      "source": "Existing category artwork",
+      "art": "refined-precise-parts"
+    },
+    "3a1d2fb00e91ffbb": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "435d95c6aaa09431": {
+      "image": "assets/gear/gi-delapouite-shotgun-rounds.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-shotgun-rounds"
+    },
+    "43e02a7458c4ddf1": {
+      "image": "assets/gear/verified/eft-5fd251a31189a17bcc172662.webp",
+      "source": "https://assets.tarkov.dev/5fd251a31189a17bcc172662-512.webp",
+      "art": "sig-mcx-300-blackout-assault-rifle-default"
+    },
+    "46981c7c0696517a": {
+      "image": "assets/gear/verified/beretta-92fs.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "beretta-92fs"
+    },
+    "473f953ea771e6bf": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "47933de82fd5456f": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "489011fd4c49b575": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "4f1adcf326946c61": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "50f8fd15ad97c008": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "53905803ba425e38": {
+      "image": "assets/gear/gi-lorc-armor-vest.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-armor-vest"
+    },
+    "56e1ac87d919353b": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "5947b752aad726fb": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "5b78e92948de9a7f": {
+      "image": "assets/gear/verified/sr25.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "sr25"
+    },
+    "6347c1cf1105e968": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "6b8ade846aeb0014": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "6ea887d24ec9854c": {
+      "image": "assets/gear/refined-shell-pack.webp",
+      "source": "Existing category artwork",
+      "art": "refined-shell-pack"
+    },
+    "75b3c69e25564095": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "7729bf577fbf3ea9": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "78ed9cb384c57d10": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "7aa113560dbc66ab": {
+      "image": "assets/gear/refined-shell-pack.webp",
+      "source": "Existing category artwork",
+      "art": "refined-shell-pack"
+    },
+    "8182ee3be65fe7dc": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "891c68b8a468cd2d": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "8cbe29260ca1553b": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "922597567b42fe22": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "923ad1403484f186": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "9279b8cb72630ec6": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "98e57d65fc7020c6": {
+      "image": "assets/gear/verified/barrett-m82a1.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "barrett-m82a1"
+    },
+    "9a010cfd93200b8e": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "9a68f10aae129cdc": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "ab006c122e9bedd3": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "ab48379fe4a35649": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "afdc94a259120cdb": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "b4a8c5a39734ee91": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "b81dfaae3f488c3e": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "c4e1ebbf25a459cc": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "c6a9847a74468ea4": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "ca9f308c5c9e80f4": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "caf4393150cb581b": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "cc00bfb8b1df92c0": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "d082c5c8fe93ea3f": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "d28f0a05bf4fdc1e": {
+      "image": "assets/gear/verified/mk14.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "mk14"
+    },
+    "d670fcef38e9e5b4": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "d76b094229112bc4": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "dc0241fb4d72d860": {
+      "image": "assets/gear/verified/remington-m24.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "remington-m24"
+    },
+    "dee94c881dd9d36c": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "e22e8a8dd06239b4": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "e3c3701452a27785": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "e4075dfea8e6672b": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "e7300c7d1163b2bd": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "f222dfb92bb7329d": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "f79234c58e6bb31f": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "f8d6fb0a0ccb0fcf": {
+      "image": "assets/gear/verified/hi-power.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "hi-power"
+    },
+    "06134915d49ce06f": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "075c1d7fffe7ef5d": {
+      "image": "assets/gear/verified/eft-5a718b548dc32e000d46d262.webp",
+      "source": "https://assets.tarkov.dev/5a718b548dc32e000d46d262-512.webp",
+      "art": "glock-9x19-17-round-magazine"
+    },
+    "0a7a4a803ee4c132": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "0e4a815dff363b7d": {
+      "image": "assets/gear/verified/eft-5a718b548dc32e000d46d262.webp",
+      "source": "https://assets.tarkov.dev/5a718b548dc32e000d46d262-512.webp",
+      "art": "glock-9x19-17-round-magazine"
+    },
+    "113ab26629fabdec": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "1313f50178f54263": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "166367c0b2e45d8d": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "17bfd946a5c873bd": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "1a346cb53558c36e": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "1c41e2caee291da1": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "21b88410878eac0e": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "253171b459390205": {
+      "image": "assets/gear/verified/aa12.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "aa12"
+    },
+    "2636fb77d4f2c417": {
+      "image": "assets/gear/verified/eft-5894a05586f774094708ef75.webp",
+      "source": "https://assets.tarkov.dev/5894a05586f774094708ef75-512.webp",
+      "art": "mpx-9x19-30-round-magazine"
+    },
+    "27c484fe2005775c": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "2a09334fc596821f": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "36b371bf1d759219": {
+      "image": "assets/gear/verified/eft-56d59948d2720bb7418b4582.webp",
+      "source": "https://assets.tarkov.dev/56d59948d2720bb7418b4582-512.webp",
+      "art": "p226-9x19-15-round-magazine"
+    },
+    "3c52707d3ed8ce61": {
+      "image": "assets/gear/refined-optics.webp",
+      "source": "Existing category artwork",
+      "art": "refined-optics"
+    },
+    "3c99d27ac67fd22e": {
+      "image": "assets/gear/gi-sbed-chaingun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-sbed-chaingun"
+    },
+    "3ddc62f9407b2f86": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "3e455f00e7e43294": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "3f11381284fc866d": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "40bc5c6acbe409d6": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "438f19203d955e2f": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "45a4782cd6b19fc9": {
+      "image": "assets/gear/verified/eft-6193d338de3cdf1d2614a6fc.webp",
+      "source": "https://assets.tarkov.dev/6193d338de3cdf1d2614a6fc-512.webp",
+      "art": "hk-usp-45-acp-12-round-magazine"
+    },
+    "47eb224ade53b64d": {
+      "image": "assets/gear/verified/awm.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "awm"
+    },
+    "4882c43b9b764cdd": {
+      "image": "assets/gear/gi-sbed-chaingun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-sbed-chaingun"
+    },
+    "4c390ccca1686d23": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "4fe441c03e7cad41": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "511606ebb61ab03d": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "527de8f6e7571b48": {
+      "image": "assets/gear/verified/eft-618168dc8004cc50514c34fc.webp",
+      "source": "https://assets.tarkov.dev/618168dc8004cc50514c34fc-512.webp",
+      "art": "fn-scar-h-762x51-20-round-magazine"
+    },
+    "562035cf8bc384e2": {
+      "image": "assets/gear/verified/eft-5926c3b286f774640d189b6b.webp",
+      "source": "https://assets.tarkov.dev/5926c3b286f774640d189b6b-512.webp",
+      "art": "hk-mp5-9x19-30-round-magazine"
+    },
+    "5726d8f5145dd702": {
+      "image": "assets/gear/verified/eft-618168dc8004cc50514c34fc.webp",
+      "source": "https://assets.tarkov.dev/618168dc8004cc50514c34fc-512.webp",
+      "art": "fn-scar-h-762x51-20-round-magazine"
+    },
+    "5cf167aeeb067848": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "5d77440f79381ef5": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "5f8f3ad9deb2e967": {
+      "image": "assets/gear/gi-sbed-grenade.webp",
+      "source": "Existing category artwork",
+      "art": "gi-sbed-grenade"
+    },
+    "626363382f2a6bcc": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "6645f4e67e7d59b0": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "684eb44ed1846ed3": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "68c620302d172b19": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "6ab589c073bef309": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "6ed078131aad3b4e": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "72d48f919edeb0cc": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "7c0ba3a6502a96fd": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "7d117d0219a861e7": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "8007f9f8177320bd": {
+      "image": "assets/gear/verified/eft-5d3eb5eca4b9363b1f22f8e4.webp",
+      "source": "https://assets.tarkov.dev/5d3eb5eca4b9363b1f22f8e4-512.webp",
+      "art": "fn-five-seven-57x28-20-round-magazine"
+    },
+    "806bcb85285a73ba": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "820df689faa98cb2": {
+      "image": "assets/gear/verified/eft-5894a05586f774094708ef75.webp",
+      "source": "https://assets.tarkov.dev/5894a05586f774094708ef75-512.webp",
+      "art": "mpx-9x19-30-round-magazine"
+    },
+    "84cd8098fe000f24": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "8922e54221a9c502": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "8e545ba3c6e6f590": {
+      "image": "assets/gear/verified/eft-5926c3b286f774640d189b6b.webp",
+      "source": "https://assets.tarkov.dev/5926c3b286f774640d189b6b-512.webp",
+      "art": "hk-mp5-9x19-30-round-magazine"
+    },
+    "955e67172fe7083a": {
+      "image": "assets/gear/verified/eft-57838f9f2459774a150289a0.webp",
+      "source": "https://assets.tarkov.dev/57838f9f2459774a150289a0-512.webp",
+      "art": "vssval-9x39-6l25-20-round-magazine-plum"
+    },
+    "95b02a79add1ed59": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "9ca87bdccdb8e2a6": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "9cd08f9679b3be5c": {
+      "image": "assets/gear/verified/eft-5d3eb5eca4b9363b1f22f8e4.webp",
+      "source": "https://assets.tarkov.dev/5d3eb5eca4b9363b1f22f8e4-512.webp",
+      "art": "fn-five-seven-57x28-20-round-magazine"
+    },
+    "9d3baf2519734843": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "a16589116dced4c7": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "a5a074be7cb8c690": {
+      "image": "assets/gear/verified/eft-57838f9f2459774a150289a0.webp",
+      "source": "https://assets.tarkov.dev/57838f9f2459774a150289a0-512.webp",
+      "art": "vssval-9x39-6l25-20-round-magazine-plum"
+    },
+    "aae5002625192b8a": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "aea9a60c591c9710": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "b7bf5cebbc053430": {
+      "image": "assets/gear/verified/eft-59411abb86f77478f702b5d2.webp",
+      "source": "https://assets.tarkov.dev/59411abb86f77478f702b5d2-512.webp",
+      "art": "hk-mp5-9x19-submachine-gun-navy-3-round-burst-sd"
+    },
+    "bb0643754bb37e4a": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "bdcd96f9d6ed7dbc": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "c351b7fbf84f67a7": {
+      "image": "assets/gear/gi-john-colburn-pistol-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-john-colburn-pistol-gun"
+    },
+    "c681173668e84859": {
+      "image": "assets/gear/gi-lorc-bolter-gun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-bolter-gun"
+    },
+    "c6e4207cf5a69160": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "cbad6fc682764178": {
+      "image": "assets/gear/gi-lorc-autogun.webp",
+      "source": "Existing category artwork",
+      "art": "gi-lorc-autogun"
+    },
+    "ce32faafdb58136d": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "d33c9051b8dd2e42": {
+      "image": "assets/gear/verified/eft-6193d338de3cdf1d2614a6fc.webp",
+      "source": "https://assets.tarkov.dev/6193d338de3cdf1d2614a6fc-512.webp",
+      "art": "hk-usp-45-acp-12-round-magazine"
+    },
+    "d6b3514eb5227da2": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "d827db011804a017": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "da75beee6bcd2ea2": {
+      "image": "assets/gear/refined-rocket-launcher.webp",
+      "source": "Existing category artwork",
+      "art": "refined-rocket-launcher"
+    },
+    "ddd802bd6427ca01": {
+      "image": "assets/gear/refined-optics.webp",
+      "source": "Existing category artwork",
+      "art": "refined-optics"
+    },
+    "e624a952e391b2ce": {
+      "image": "assets/gear/refined-optics.webp",
+      "source": "Existing category artwork",
+      "art": "refined-optics"
+    },
+    "ec7710fa2e88be61": {
+      "image": "assets/gear/verified/barrett-m82a1.webp",
+      "source": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+      "art": "barrett-m82a1"
+    },
+    "f19ac8d4da72482d": {
+      "image": "assets/gear/gi-delapouite-machine-gun-magazine.webp",
+      "source": "Existing category artwork",
+      "art": "gi-delapouite-machine-gun-magazine"
+    },
+    "faf2a636508cfd4d": {
+      "image": "assets/gear/verified/eft-56d59948d2720bb7418b4582.webp",
+      "source": "https://assets.tarkov.dev/56d59948d2720bb7418b4582-512.webp",
+      "art": "p226-9x19-15-round-magazine"
+    },
+    "ff65b8a131309086": {
+      "image": "assets/gear/verified/eft-57dc2fa62459775949412633.webp",
+      "source": "https://assets.tarkov.dev/57dc2fa62459775949412633-512.webp",
+      "art": "kalashnikov-aks-74u-545x39-assault-rifle"
+    }
+  },
+  "sources": {
+    "assets/models/verified/mp5.glb": "https://gintoki1234.itch.io/mp5-a2",
+    "assets/models/verified/mp5sd.glb": "https://www.counter-strike.net/workshop/workshopresources",
+    "assets/models/verified/g36c.glb": "https://gamebanana.com/models/4566",
+    "assets/models/verified/aks74u.glb": "https://nekis5-3d.itch.io/free-aksu-pack-optimized-low-poly-aks-74u-model-for-fpsmodding",
+    "assets/models/verified/ak47.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/hi-power.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/beretta-92fs.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/fiveseven.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/p226.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/m1911.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/glock-18.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/steyr-tmp.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/mp7.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/uzi.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/kriss-vector.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/sig-mpx.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/hk-g3a3.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/mk14.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/scar-h.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/scar-l.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/sr25.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/svd.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/vss.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/pkm.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/rpk-74.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/m249.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/m60.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/minigun.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/awm.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/barrett-m82a1.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/remington-m24.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/aa12.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/benelli-m4.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/spas12.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/remington-870.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/famas.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/p90.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns",
+    "assets/models/verified/aug-a3.glb": "https://retrofleshed.itch.io/arsenal-128-free-3d-guns"
+  }
+}

@@ -1,0 +1,637 @@
+{
+  "assets/models/1301.glb": {
+    "hash": "19098ea089bd355865a231cdc212d55f6153b8afc41726cabf7e9663290de53b",
+    "bytes": 4561964,
+    "transfer": 3530130
+  },
+  "assets/models/accuracy_international_ax50.glb": {
+    "hash": "83fe35b29ca9df7faccc5615fc546ec0dfbe85cda111f43eadd0b7adc4ffe46e",
+    "bytes": 1896920,
+    "transfer": 368222
+  },
+  "assets/models/ak-15.glb": {
+    "hash": "4a2ac908994282e0a23b97242371bb3d43824dc8789fd215ed4947116826fb7b",
+    "bytes": 1795400,
+    "transfer": 255227
+  },
+  "assets/models/ak-74m.glb": {
+    "hash": "b0699f30cd019b50b3b6d5e24e20ca3633b0c2be8a1d7fe270dcd0cade528aaf",
+    "bytes": 3843180,
+    "transfer": 3322885
+  },
+  "assets/models/ak12.glb": {
+    "hash": "71c7bdeee9c4dcc6fc6205a1852675ccc60748d3ee6618a47da0578b0b2c4e4a",
+    "bytes": 4560340,
+    "transfer": 3790542
+  },
+  "assets/models/armor-kevlar-vest.glb": {
+    "hash": "d1865b10d812c5c5d089f67c622b8b771932641eca196c46b03066c632519ad8",
+    "bytes": 3450928,
+    "transfer": 2052102
+  },
+  "assets/models/armor-police.glb": {
+    "hash": "e4a52bf41021607df1f049f8d1b65a434b6d874e6ad6952c25656bfbaf5695c9",
+    "bytes": 10398856,
+    "transfer": 8712949
+  },
+  "assets/models/aw50.glb": {
+    "hash": "86ad52c642624fde5b3b00766d903ba81c193a665e01a149aeb615ae6324a03f",
+    "bytes": 2515792,
+    "transfer": 1915588
+  },
+  "assets/models/awm.glb": {
+    "hash": "7b18fa1a5b1c335ea76e0ffd2e6476dfd7fed1135db177c0973b289cdb3acc9b",
+    "bytes": 4373828,
+    "transfer": 3889002
+  },
+  "assets/models/ballistic-shield.glb": {
+    "hash": "d5b0a7be771fe935e01f7d5b8c9570c53923653a729c20a989f2b6b98ff5c878",
+    "bytes": 482088,
+    "transfer": 106662
+  },
+  "assets/models/barrett_m82_bakedtextured.glb": {
+    "hash": "a0964ddc3342e614ad272476143d5303269a44b3598a04347f653b16247ebc21",
+    "bytes": 4658012,
+    "transfer": 3947632
+  },
+  "assets/models/benelli-m4.glb": {
+    "hash": "32b87c036000a86525fceb83c1717f1ee2fd5c6b48e7a600d63fba80192c6e8d",
+    "bytes": 5788520,
+    "transfer": 5048151
+  },
+  "assets/models/blaser_r93_tactical.glb": {
+    "hash": "a5d01ac5417c44113379baeebe1bb702fde53e0c1f7162df3327f32002d0fec2",
+    "bytes": 178008,
+    "transfer": 37444
+  },
+  "assets/models/c14_timberwolf.glb": {
+    "hash": "29a52f4a541c543b61b7cfc2e16e7f31bcb3806add91fb7caf07c2deb8c8fa25",
+    "bytes": 1231072,
+    "transfer": 290228
+  },
+  "assets/models/c8.glb": {
+    "hash": "2b950b5c7aa62591c0139ca4c8e0af231c41267f418ab9295eccd3337e9306f9",
+    "bytes": 1909708,
+    "transfer": 466940
+  },
+  "assets/models/compound-bow.glb": {
+    "hash": "7cd964eb985fc58391a54dc1b6f845bb4de25b72113fc3a5be8b1ca7319e039c",
+    "bytes": 153964,
+    "transfer": 21370
+  },
+  "assets/models/concealed-handgun-keptec-pr57.glb": {
+    "hash": "d222e7a5fa868c1d21fd2ea20be0c3a553d032ce312f8a72e18cce7aa24288fe",
+    "bytes": 7590956,
+    "transfer": 6690124
+  },
+  "assets/models/crossbow.glb": {
+    "hash": "d303290cbb838922146144ebd5874dccd018b99f5523955b61c2e1bba761062e",
+    "bytes": 5729404,
+    "transfer": 4810909
+  },
+  "assets/models/dsr2.glb": {
+    "hash": "09f7b7e1d52e2bb93538998c216db4b88ec28be1b9cd59a47f24dfc2576bc47c",
+    "bytes": 636880,
+    "transfer": 86061
+  },
+  "assets/models/ech.glb": {
+    "hash": "fcd11e6e7a38b4d45c44019c029dbe8644b7aff4302580841ec866a068d59eff",
+    "bytes": 1125500,
+    "transfer": 955394
+  },
+  "assets/models/famas.glb": {
+    "hash": "2e33d643608d7afb28f7ccdb3eb8efb80ea3483a07fb722092a0935d7a611e0f",
+    "bytes": 3973464,
+    "transfer": 2807997
+  },
+  "assets/models/fp6.glb": {
+    "hash": "bfc51c7413c13aa51cb11f7c2768aa4a7e7f1db4def967aba5052edc64cc3c14",
+    "bytes": 4318952,
+    "transfer": 3817373
+  },
+  "assets/models/fx-05.glb": {
+    "hash": "f54f349ee579b0b7ce56672e7dc6b58ac347173cbc9aa36da19a1e3b11ddc59c",
+    "bytes": 2306136,
+    "transfer": 1452430
+  },
+  "assets/models/g18.glb": {
+    "hash": "46bf2c632eaaaf393c5b2a3cb838f9e29c80d1637c1b95d5f81034527a72e973",
+    "bytes": 3365240,
+    "transfer": 2898207
+  },
+  "assets/models/g30.glb": {
+    "hash": "7c7ddeaac6c314c47777141379ddac3a28a3c665857cf11e8a374f1497a9f7eb",
+    "bytes": 485844,
+    "transfer": 123873
+  },
+  "assets/models/g3sg1_counter_strike_2.glb": {
+    "hash": "f26532348be1e8f422f33ee7dd56bd2d34b163a7d3c93c4411d5756f705c7d13",
+    "bytes": 5838736,
+    "transfer": 4283416
+  },
+  "assets/models/helmet.glb": {
+    "hash": "c580176a9690231f08b1cb5e09ac55ecf120683ed90c3e050f86abe7c9a29dae",
+    "bytes": 1985964,
+    "transfer": 1783862
+  },
+  "assets/models/hk_g3_of_some_description.glb": {
+    "hash": "797995bd6fa522787c8f1710bac9c6a9926e90a7345bfbd75bfce03c6dd8707d",
+    "bytes": 2901452,
+    "transfer": 2418388
+  },
+  "assets/models/hk416.glb": {
+    "hash": "b75b5961654982abc1634c337cb677fae7d9cf5a9df31e469fe28a0cbfa19e0e",
+    "bytes": 4475652,
+    "transfer": 3254619
+  },
+  "assets/models/kimber_1911.glb": {
+    "hash": "c5e96f271bc5075f2d7a16e1e9d2ed7d7c5656083ef16447a733c4cbf8327abe",
+    "bytes": 5244640,
+    "transfer": 4679532
+  },
+  "assets/models/kriss_vector.glb": {
+    "hash": "b5aba2f43c4282b4083a98e30b63618f4071ca5b0d3dab25ae890f77870219d3",
+    "bytes": 6378136,
+    "transfer": 5695377
+  },
+  "assets/models/l119.glb": {
+    "hash": "e77a5469d4fad107f0c2a6108df17bc3f75528e697f965f7003ccdf5df5305b6",
+    "bytes": 761512,
+    "transfer": 173500
+  },
+  "assets/models/m-107_gameready_model.glb": {
+    "hash": "92d7976741a8f71283dc648ca0dc2ce96168aa5efa62dc180cb02c84e42e371f",
+    "bytes": 2610648,
+    "transfer": 2018936
+  },
+  "assets/models/m110.glb": {
+    "hash": "74fc67c65042651face87a2939e238cb3acc03fd79666257b64009fb9807815d",
+    "bytes": 1882216,
+    "transfer": 473712
+  },
+  "assets/models/m16a1.glb": {
+    "hash": "944a30e61468fc7fc037e6d0af802e113d14840204e16fad0458626187ea885f",
+    "bytes": 2118200,
+    "transfer": 1892084
+  },
+  "assets/models/m24_sniper__freefire.glb": {
+    "hash": "a40832450b5d9af32c5c4adfe1cd5f7b73afba781c67d9128170a422d952dbea",
+    "bytes": 344068,
+    "transfer": 234635
+  },
+  "assets/models/m240.glb": {
+    "hash": "32126b3f86c5ce303823aa570dda55a5e6d37dba07e788bb6fa8be3cf59e238e",
+    "bytes": 6969428,
+    "transfer": 6174518
+  },
+  "assets/models/m249_counter_strike_2.glb": {
+    "hash": "88dda03c38e3073a24191e60c0d84cd8f5fea4b09bb55864ee462e0d87061366",
+    "bytes": 7640932,
+    "transfer": 5179704
+  },
+  "assets/models/m700.glb": {
+    "hash": "c6d46d44f4c74f75b24e7e1eafb104c29084983d38912d8708e52e476504852f",
+    "bytes": 3391660,
+    "transfer": 2909417
+  },
+  "assets/models/mars-l.glb": {
+    "hash": "f8340402a3ec4ee71a70f678017bdacf269d290fb03d16f82c86dcbdfe00ce50",
+    "bytes": 2232016,
+    "transfer": 1414422
+  },
+  "assets/models/mcx-spear.glb": {
+    "hash": "664fc48aa828318b80ed2bdd4c2f5d001aa002b443d8a2113bddaa6948edede4",
+    "bytes": 523960,
+    "transfer": 288891
+  },
+  "assets/models/mcx.glb": {
+    "hash": "409464daa9fa5ab0142248bcc1e5a1fc0b08ee90abde9ff13ead2c8e98c61d00",
+    "bytes": 2812592,
+    "transfer": 830492
+  },
+  "assets/models/mg_3_low-poly.glb": {
+    "hash": "45e41979954472c211f267286fc116788940ea3813292cf3aae27fc48dc195e7",
+    "bytes": 1606504,
+    "transfer": 362016
+  },
+  "assets/models/mg36.glb": {
+    "hash": "61042530bca88884c8a3d6cd57d478b6d2bb5acb31e3d91902e77daf9e39aef8",
+    "bytes": 5087072,
+    "transfer": 4277113
+  },
+  "assets/models/mich.glb": {
+    "hash": "980f68a59c9abf6f3f051daafb3d79fb5c4495448306408b0ce7d3422de3ed62",
+    "bytes": 2931444,
+    "transfer": 2364341
+  },
+  "assets/models/mk13.glb": {
+    "hash": "126098b39031b139b59cef0bc07bb41d00c6cfb779d1419873e632b00494587b",
+    "bytes": 4009028,
+    "transfer": 2603778
+  },
+  "assets/models/mk14.glb": {
+    "hash": "f20e2e77e25f9d661e08f03224b8973360ff7bff134bbd8ed09cadf40f3b7980",
+    "bytes": 1816828,
+    "transfer": 287544
+  },
+  "assets/models/mk17-scar.glb": {
+    "hash": "a8f1e9c390e45c7b532197cbd618fabbd922713dcc2391c9e3e5ac3bb3bc8fb2",
+    "bytes": 3621712,
+    "transfer": 3170224
+  },
+  "assets/models/mk18.glb": {
+    "hash": "0a3369caa6ebaf47f5dca44448a5f6b2beed9637730fadb02f6596189cbebaab",
+    "bytes": 5843276,
+    "transfer": 4166699
+  },
+  "assets/models/mp7.glb": {
+    "hash": "201547a665d80c5981c30c3d76224e4a176da955435bad32840505035ecf5658",
+    "bytes": 838124,
+    "transfer": 688615
+  },
+  "assets/models/mp9.glb": {
+    "hash": "e43d75a0ffb2a9d98a324a2778d4318dc56c12e568ba933588b25193de04eb94",
+    "bytes": 4804128,
+    "transfer": 4057737
+  },
+  "assets/models/mpx.glb": {
+    "hash": "8525d152780b1d7ea62b6d5e3d49012a8ecf5c6c6cf1aba47d2171b82986b260",
+    "bytes": 1302052,
+    "transfer": 519841
+  },
+  "assets/models/mrad.glb": {
+    "hash": "126098b39031b139b59cef0bc07bb41d00c6cfb779d1419873e632b00494587b",
+    "bytes": 4009028,
+    "transfer": 2603778
+  },
+  "assets/models/msg1.glb": {
+    "hash": "d5f05fc52c84229f39c31504d9747eada9c06a03813b764e6e7a27986219b8dc",
+    "bytes": 1079392,
+    "transfer": 159999
+  },
+  "assets/models/pkm.glb": {
+    "hash": "6a4f8134688599aca2f825af7935f557b7d114d88329c02b3b08cd24533e2435",
+    "bytes": 1955216,
+    "transfer": 1084508
+  },
+  "assets/models/power-armour.glb": {
+    "hash": "7b414bd0a6ae5610d9475264f6b8e0bd5080bce3e1fda14b3497ccfa8cb4b742",
+    "bytes": 2088836,
+    "transfer": 1753983
+  },
+  "assets/models/pss.glb": {
+    "hash": "c517e421ee0cd027772ac4b5258e7f62a3e53f609b08028a7ba93c79400bf937",
+    "bytes": 539312,
+    "transfer": 86840
+  },
+  "assets/models/q-guns50-assaultrifle2-1.glb": {
+    "hash": "246cba229574fc7e4a34942400e6946f1b4d460fca8370be3c8349cd7d4c345f",
+    "bytes": 133492,
+    "transfer": 26530
+  },
+  "assets/models/q-guns50-bullpup-1.glb": {
+    "hash": "93031fcd89407137f1024453dd53b55018dfa5be8b48a0c41e7af92e19047c7b",
+    "bytes": 152828,
+    "transfer": 30300
+  },
+  "assets/models/q-guns50-bullpup-2.glb": {
+    "hash": "e77881f8c0d41a1ab677923d9d53be1e6bd551670025d2bb9feb4bd7b89670c2",
+    "bytes": 140660,
+    "transfer": 28215
+  },
+  "assets/models/rpk74m.glb": {
+    "hash": "1687e2c6a4044286bb32c60957c884f36351fc900ea930c4a4da583c5ce9ad26",
+    "bytes": 4412664,
+    "transfer": 3160181
+  },
+  "assets/models/ruger-mk4.glb": {
+    "hash": "2fce4bffb4e22b1181ee18b8710b0221ea9748d9a550f4d3df620dd3e31b537f",
+    "bytes": 8501680,
+    "transfer": 6271528
+  },
+  "assets/models/scar_l.glb": {
+    "hash": "a435e0d3f28f2b1b71ac9250113ec48b8154f6b40aa8b277113f4af702b367cc",
+    "bytes": 4107964,
+    "transfer": 3160923
+  },
+  "assets/models/scar-h.glb": {
+    "hash": "a8f1e9c390e45c7b532197cbd618fabbd922713dcc2391c9e3e5ac3bb3bc8fb2",
+    "bytes": 3621712,
+    "transfer": 3170224
+  },
+  "assets/models/sg550.glb": {
+    "hash": "f57d4ba4a18ae1cc814282eaa28e050335f7eff4499df002302397885d3627ff",
+    "bytes": 1207992,
+    "transfer": 264454
+  },
+  "assets/models/shield-swat.glb": {
+    "hash": "36c8c0428fb9c258f954ea06a0e9586962e944a9b642047d6777f3e8d353a274",
+    "bytes": 1989004,
+    "transfer": 1778228
+  },
+  "assets/models/sig_sauer_716i.glb": {
+    "hash": "81bd6758c374322b4b4af7797efd5a7a563b0d2f211bd9d1d1a8218ffc0a1300",
+    "bytes": 9705340,
+    "transfer": 8285148
+  },
+  "assets/models/sig553.glb": {
+    "hash": "f6db11883003786d8e182851997d69cf436de75952c679c22e7958d330799fad",
+    "bytes": 655020,
+    "transfer": 156990
+  },
+  "assets/models/spas12.glb": {
+    "hash": "1c0f648203635f7b8a927741c40b6e3d3b61c06b7f9690246657734d1c4216c1",
+    "bytes": 4207256,
+    "transfer": 3706009
+  },
+  "assets/models/spas15.glb": {
+    "hash": "9fa2070f11e3314a40609eaf7a07b645400de2fff04f99b3d71e07fded007df0",
+    "bytes": 267644,
+    "transfer": 59761
+  },
+  "assets/models/sr25.glb": {
+    "hash": "ade81a122f85d479d6a90e4a623e0751047cbd01ff1752fc2098252386ed5a56",
+    "bytes": 2037296,
+    "transfer": 327471
+  },
+  "assets/models/ssg69.glb": {
+    "hash": "346c239a0704a69a0e10c0752f9e3f5e750ac9a593659d2bbab89a5c820b9ab4",
+    "bytes": 4696952,
+    "transfer": 4131096
+  },
+  "assets/models/stealth-suit.glb": {
+    "hash": "f4243ad8fd51e60d5664a20d17a41ae7ad0750b3645f71b0fb50c707c87d9737",
+    "bytes": 5947616,
+    "transfer": 5336913
+  },
+  "assets/models/svd_dragunov_sniper_rifle.glb": {
+    "hash": "d761e751fe97c606797df31681f1add513e31c48022e6075527dd41fb6242240",
+    "bytes": 6438848,
+    "transfer": 5548731
+  },
+  "assets/models/tactical-gloves.glb": {
+    "hash": "24c31883f6c2b84a610c6e2ae5caaa5cb00c443187114ab5d0913ba58e4c9523",
+    "bytes": 439760,
+    "transfer": 104443
+  },
+  "assets/models/tactical-knee-pads.glb": {
+    "hash": "6b3ad1e74e5cedfd4346d327adc5f003b027cc23807e61670ecb2f7f1c7596b6",
+    "bytes": 439760,
+    "transfer": 104443
+  },
+  "assets/models/tactical-vest.glb": {
+    "hash": "3298451c2dadd09836aa9bf34a167b410a838dd08bda0f2d1b083d80662bfb77",
+    "bytes": 439760,
+    "transfer": 104443
+  },
+  "assets/models/tar-21.glb": {
+    "hash": "b4cc252c539b176e373e3228525337e194164ecc014275181ced22e1677e7f1c",
+    "bytes": 318840,
+    "transfer": 70665
+  },
+  "assets/models/usp-match.glb": {
+    "hash": "7159802ad71c9307aac5afd1e9ac9d4754d0c7103226cf0594c094f3278f3ec4",
+    "bytes": 2242448,
+    "transfer": 1905250
+  },
+  "assets/models/usp45.glb": {
+    "hash": "74d82f63289b0c82a90e0f2d4706deb14dee0ac0b50e97e1f55442b39a477553",
+    "bytes": 3248888,
+    "transfer": 2508581
+  },
+  "assets/models/verified/aa12.glb": {
+    "hash": "55c981e23a6b20dc620f6a5e137a4eed4450f01ba9a14c051d32afe3b5cfca08",
+    "bytes": 1355992,
+    "transfer": 1106016
+  },
+  "assets/models/verified/ak47.glb": {
+    "hash": "a6fc781568c80e82e17615930261621c2f6c026b09c564b8fb327e72789c5edf",
+    "bytes": 1368564,
+    "transfer": 1167683
+  },
+  "assets/models/verified/aks74u.glb": {
+    "hash": "5097216a67ceed84f44488da8410eea8fe2b1fea1ed2802a264016533be15268",
+    "bytes": 3178824,
+    "transfer": 1831618
+  },
+  "assets/models/verified/aug-a3.glb": {
+    "hash": "0a20a6255d84babcb8fc50bf7ffd52c1a420cb953170b44a06b33f2b6762884f",
+    "bytes": 1575668,
+    "transfer": 1283449
+  },
+  "assets/models/verified/awm.glb": {
+    "hash": "25e5d4820369c7d4f7b4206c744448e7f94c36c23ec61456cb758aec771aa0ac",
+    "bytes": 1607128,
+    "transfer": 1272762
+  },
+  "assets/models/verified/barrett-m82a1.glb": {
+    "hash": "6cf9500400337e356d4400a0a833d93e6b0f8439d2ec67f2768ed135cfaf1619",
+    "bytes": 1642300,
+    "transfer": 1266522
+  },
+  "assets/models/verified/benelli-m4.glb": {
+    "hash": "7c29c20a99e84f450d40cb0e51714111f49443bbb95e68503924772e7e2155e1",
+    "bytes": 1361252,
+    "transfer": 1134995
+  },
+  "assets/models/verified/beretta-92fs.glb": {
+    "hash": "fa77ea8700a244259af81349c64f22fba2580051eeb8a09fd25d68134ae8ab42",
+    "bytes": 1233872,
+    "transfer": 1074089
+  },
+  "assets/models/verified/famas.glb": {
+    "hash": "2695c3573737a2e29805a05175d73e59be7a357714be88fc0acf8d0d6537468a",
+    "bytes": 1577176,
+    "transfer": 1281204
+  },
+  "assets/models/verified/fiveseven.glb": {
+    "hash": "798fb08ba3155e83cb495eb1a3353eb3bef5f2e46089d70a9e4759f6b3fa708c",
+    "bytes": 1517400,
+    "transfer": 1168903
+  },
+  "assets/models/verified/g36c.glb": {
+    "hash": "6f7e3438864bc715aabfe42bf37fb9ed466449bcecbde6f17cfe114f5be5d5ac",
+    "bytes": 2219964,
+    "transfer": 1678253
+  },
+  "assets/models/verified/glock-18.glb": {
+    "hash": "577b1fc216f8ab96dd9f74da2ff5b6c7cdabf910b2a33300eedc02398249ed12",
+    "bytes": 1340980,
+    "transfer": 1131259
+  },
+  "assets/models/verified/hi-power.glb": {
+    "hash": "70704ce04a17456a5c06364d56627a54f526172ce74d7a127f05f444168e1910",
+    "bytes": 1231108,
+    "transfer": 1020184
+  },
+  "assets/models/verified/hk-g3a3.glb": {
+    "hash": "b260a0a839e9d49932e5cabc1465142cd989f3a53a91d90e1bd8626b1e3025c7",
+    "bytes": 1502268,
+    "transfer": 1210308
+  },
+  "assets/models/verified/kriss-vector.glb": {
+    "hash": "e8b303aef3cb6fd7805f7065be3127eade5675d70339941e3de429b3e01ee5ba",
+    "bytes": 1524888,
+    "transfer": 1220067
+  },
+  "assets/models/verified/m1911.glb": {
+    "hash": "2a3af882692a34803800ee9fbc96b8583d29d126fbdc207f3f147e387d1ede48",
+    "bytes": 1364248,
+    "transfer": 1060727
+  },
+  "assets/models/verified/m249.glb": {
+    "hash": "1b545d1ef7b13e6c6287dc66b741c79654bb10424a7ee8129ad25bc7d8a8d9e9",
+    "bytes": 1784552,
+    "transfer": 1328317
+  },
+  "assets/models/verified/m60.glb": {
+    "hash": "2c246e722603154f7668b270a4f982607afacf3a9e12ba1b7686a3be08eb08f1",
+    "bytes": 1841260,
+    "transfer": 1397364
+  },
+  "assets/models/verified/minigun.glb": {
+    "hash": "1160006ae5939e4eb23ada8b371d9413a62274c2d1b6e52d86d7e231fe98ebe3",
+    "bytes": 1671564,
+    "transfer": 1304394
+  },
+  "assets/models/verified/mk14.glb": {
+    "hash": "98ffa270fd8e77bf60ba32a7f2f58aa2343618a9b6eaed23d7102d4c4dc77ad2",
+    "bytes": 1860616,
+    "transfer": 1475553
+  },
+  "assets/models/verified/mp5.glb": {
+    "hash": "691ea785270909008887f59623c4a97df95d05210e085fa71b7f28e3f9956f40",
+    "bytes": 19970984,
+    "transfer": 15242286
+  },
+  "assets/models/verified/mp5sd.glb": {
+    "hash": "84e39924f663185e665cf8d8eb5fa03ad8b747832c3cb5beb2680ef6f57b300d",
+    "bytes": 4083968,
+    "transfer": 1127333
+  },
+  "assets/models/verified/mp7.glb": {
+    "hash": "84bf83bb93585844afdaef4fc46e0ac34a8cef6a83314df7a52db58b8f885ce8",
+    "bytes": 1615496,
+    "transfer": 1300584
+  },
+  "assets/models/verified/p226.glb": {
+    "hash": "f3ecca4a137ddd79a9c0efae29af6864e79096861f313510ad41baa7eb3aa192",
+    "bytes": 1338200,
+    "transfer": 1135185
+  },
+  "assets/models/verified/p90.glb": {
+    "hash": "aa0229f85b9815381717ead318d8195bb9badd25fc4ab6365eee070ed085dff7",
+    "bytes": 1345400,
+    "transfer": 1053453
+  },
+  "assets/models/verified/pkm.glb": {
+    "hash": "fc10e1eb5df99d8d1b42a326144f32446d543ac87d3ed95f3c2662f6e93bc6b5",
+    "bytes": 1678288,
+    "transfer": 1301224
+  },
+  "assets/models/verified/remington-870.glb": {
+    "hash": "23d654ce9849adc22c4e4b25e589e12de65e3d1adbe0bd8eb8e22a3e8ead8aae",
+    "bytes": 1360172,
+    "transfer": 1173167
+  },
+  "assets/models/verified/remington-m24.glb": {
+    "hash": "f635dc445715650412ba7632b911cea14a1f44a463d42dae0d1ab53df55805ee",
+    "bytes": 1705548,
+    "transfer": 1408238
+  },
+  "assets/models/verified/rpk-74.glb": {
+    "hash": "b4f8e5197f566039cacd3794197454d5c3102edfd6aec147b5a90268dd261dd8",
+    "bytes": 1556264,
+    "transfer": 1235981
+  },
+  "assets/models/verified/scar-h.glb": {
+    "hash": "9b992b4077af83d6dfdcf20c0b2e5970eff8d8e4b49b1c3ceb2149168a4d1fbf",
+    "bytes": 1706884,
+    "transfer": 1366318
+  },
+  "assets/models/verified/scar-l.glb": {
+    "hash": "1423be2de835974cdde0499348b8c8373321e757a7706a5e3265970ce7f6eef0",
+    "bytes": 1484420,
+    "transfer": 1249870
+  },
+  "assets/models/verified/sig-mpx.glb": {
+    "hash": "61bd014396c579528a20496b0b84a94a737ec1d54745c3dd126427aed9f381c3",
+    "bytes": 1706636,
+    "transfer": 1343294
+  },
+  "assets/models/verified/spas12.glb": {
+    "hash": "b931f8bb57892cba8c6146eb5fe125b4a3c277f06384c40bba3fa922fd7a9e6b",
+    "bytes": 1371520,
+    "transfer": 1177171
+  },
+  "assets/models/verified/sr25.glb": {
+    "hash": "9bed261033885fd9d1b7d26baef8fbb535e79fb86f1bee6edbd1698c8798de99",
+    "bytes": 1835536,
+    "transfer": 1400433
+  },
+  "assets/models/verified/steyr-tmp.glb": {
+    "hash": "b6633601b2b1e97c6489830b590bb3d4b86cf9107853df4e0c96ca92a905ec62",
+    "bytes": 1306012,
+    "transfer": 1087271
+  },
+  "assets/models/verified/svd.glb": {
+    "hash": "8fda8ce1a26d2a498092a3d43ff50afdeb9b0d8356d9406fe669758307445df8",
+    "bytes": 1561516,
+    "transfer": 1273991
+  },
+  "assets/models/verified/uzi.glb": {
+    "hash": "3118c4566aacecf7ca307c51e2c8655b1c56cebdf1c5770d9a1f3a16a754c551",
+    "bytes": 1746716,
+    "transfer": 1405196
+  },
+  "assets/models/verified/vss.glb": {
+    "hash": "0c374553530e9e2c7b577de9fbfd847504b84c20e8f1c20393dc8f85dd4ddb85",
+    "bytes": 1452108,
+    "transfer": 1204940
+  },
+  "assets/models/vest-black.glb": {
+    "hash": "b131704c0887e59c83215ce0f695e484d965ccae2b76479607d27e5cd5b540fa",
+    "bytes": 2498400,
+    "transfer": 2038561
+  },
+  "assets/models/vest-cobalt.glb": {
+    "hash": "95ced84138b5dc085f353501e29e7c265190b106da6d466079f45e6eef2dba7e",
+    "bytes": 2166968,
+    "transfer": 1862625
+  },
+  "assets/models/vest1.glb": {
+    "hash": "e9c7536a2a4c90f03df5ac5a39802d18470aae9f6c456e0e14faf28937cb2f1b",
+    "bytes": 1905040,
+    "transfer": 1424779
+  },
+  "assets/models/vest2.glb": {
+    "hash": "784aa546378ac6908a811d6b738bc806a0a7f733802fb096a1ddc6c372fe6cfd",
+    "bytes": 2575160,
+    "transfer": 2187808
+  },
+  "assets/models/vest3.glb": {
+    "hash": "945af5e3021933b25eeaad843a12dfc3dad34f596d484afbdb9e1286b6c4de0e",
+    "bytes": 2891804,
+    "transfer": 2382966
+  },
+  "assets/models/vest4.glb": {
+    "hash": "ccd825843342539f82426b17b5985e5527ce254b4d175e1597829971654ff546",
+    "bytes": 2632340,
+    "transfer": 2157542
+  },
+  "assets/models/vest5.glb": {
+    "hash": "e14e8bb3abdab561c65e5d9a7824ae80ac2c6f9ffa4180c6124df12d7d2abab9",
+    "bytes": 2602060,
+    "transfer": 2156740
+  },
+  "assets/models/vss_vintorez.glb": {
+    "hash": "a861a266f47beabd028c7cc9453abe72bc3caed46699bbd5942793e5cb12ac91",
+    "bytes": 4931404,
+    "transfer": 4422129
+  },
+  "assets/models/xm109_osw.glb": {
+    "hash": "e11ae7958974cd91cf3c631f9f1d035ca99655ce359d627a33e59144bb33b118",
+    "bytes": 3323176,
+    "transfer": 705461
+  }
+}

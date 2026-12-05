@@ -1,12 +1,14 @@
 
 import {applyBookSounds, pistolSuppressorDescription, pistolSuppressorName, soundUpdates} from "../scripts/book-sounds.mjs";
+import {insurgencySoundUpdates} from "../scripts/insurgency-sounds.mjs";
 import {access, glob, readFile} from "node:fs/promises";
 import {createHash} from "node:crypto";
 import {createRequire} from "node:module";
 import {fileURLToPath, pathToFileURL} from "node:url";
 import {applyPackArtwork} from "./gear/artwork.mjs";
 
-const [dependency = "classic-level", packRoot, write] = process.argv.slice(2);
+const [dependency = "classic-level", packRoot, write, scope] = process.argv.slice(2);
+const insurgencyOnly = scope === "--insurgency-only";
 const {ClassicLevel} = createRequire(import.meta.url)(dependency);
 const manifest = JSON.parse(await readFile(new URL("../module.json", import.meta.url), "utf8"));
 const root = packRoot ? pathToFileURL(packRoot + "/") : new URL("../packs/", import.meta.url);
@@ -29,7 +31,7 @@ function pistolSuppressor(pack, source) {
 }
 
 try {
-  for (const pack of manifest.packs.filter(pack => pack.type === "Item")) {
+  for (const pack of manifest.packs.filter(pack => pack.type === "Item" && (!insurgencyOnly || pack.name === "modern-arms"))) {
     const db = new ClassicLevel(fileURLToPath(new URL(pack.name, root)), {createIfMissing: false, valueEncoding: "json"});
     await db.open();
     const edits = [];
@@ -42,12 +44,15 @@ try {
         if (value.name === "Suppressor") sourceSuppressor = value;
         if (value.name === pistolSuppressorName) hasPistolSuppressor = true;
       }
-      const update = soundUpdates(value);
+      const update = insurgencyOnly ? insurgencySoundUpdates(value) : soundUpdates(value);
       if (!Object.keys(update).length) continue;
       edits.push({type: "put", key, value: applyBookSounds(value, update)});
     }
-    if (pack.name === "modern-ops" && !hasPistolSuppressor) edits.push(pistolSuppressor(pack.name, sourceSuppressor));
-    for (const {value} of edits) for (const [path] of JSON.stringify(value.flags).matchAll(/assets\/sfx\/[^"]+\.ogg/g)) referenced.add(path);
+    if (!insurgencyOnly && pack.name === "modern-ops" && !hasPistolSuppressor) edits.push(pistolSuppressor(pack.name, sourceSuppressor));
+    const base = insurgencyOnly ? "assets/sfx/insurgency/" : "assets/sfx/";
+    for (const {value} of edits) for (const [path] of JSON.stringify(value.flags).matchAll(/assets\/sfx\/[^"]+\.ogg/g)) {
+      if (path.startsWith(base)) referenced.add(path);
+    }
   }
   for (const path of referenced) {
     if (!path.includes("*")) await access(new URL("../" + path, import.meta.url));

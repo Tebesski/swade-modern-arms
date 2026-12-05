@@ -38,8 +38,10 @@ const healingGel = {notes:"Grants +2 to Healing rolls for recent Wounds or stabi
   use:useEffect("Medi-Gel", [change("@Skill{Healing}[system.die.modifier]",2)], [1,"rounds"]), capacity:10};
 const vigorRequest = (penalty,description) => ({trait:"Vigor",tn:4,penalty,description});
 const mask = {flags:["gas-mask","sealed-breathing"],notes:"A filtering respirator that protects its wearer from airborne poisons and toxins."};
-const rounds = (name,notes,supply,extra={}) => ["Modified Rounds – "+name,0.5,250,
-  {calibre:"Modified Rounds",capacity:15,supply:{damage:"+2",...supply},notes,points:"1 Resource Point",estimated:["cost","magazine capacity","weight"],...extra}];
+const modifiedRoundCount = 15;
+const rounds = (name,notes,supply,extra={}) => ["Modified Rounds – "+name,0.5 / modifiedRoundCount,250 / modifiedRoundCount,
+  {calibre:"Modified Rounds",quantity:modifiedRoundCount,bulkPer:modifiedRoundCount,
+    supply:{damage:"+2",forMagazines:["*"],...supply},notes,points:"1 Resource Point",estimated:["cost","weight"],...extra}];
 
 export const extraGear = {
   "Modern Ops": [

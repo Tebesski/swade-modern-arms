@@ -5,6 +5,7 @@ const tech = "icons/commodities/tech/";
 const device = "icons/tools/tech/badge-communicator.webp";
 const batteryName = "Power Armour Battery";
 const standardBattery = {duration: 72 * hour, recharge: 6 * hour};
+const combatId = "swade-better-combat";
 const change = (key, value, type = "add") => ({key, value, type, phase: "initial", priority: null});
 const tagged = (...flags) => ({attachment: {flags}});
 const attachment = name => "attachment:" + name;
@@ -44,10 +45,13 @@ function chassis(name, armor, weight, cost, spaces, color, dimensions) {
 function modification(name, group, cost, weight, notes, options = {}) {
   const {spaces = 1, limit = 1, passive = false, changes, battery, skill, fitSeconds, sharedActions, icon = device, ...extra} = options;
   return {kind: "attachment", name, page: 52, cost, weight, icon, dimensions: [weight >= 5 ? 2 : 1, 1], slot: MOD_SLOT,
-    chassisMod: {group, spaces, ...(limit !== null && {limit}), requiresPower: !passive, ...(battery && {battery}), ...(skill && {skill}),
+    chassisMod: {group, ...(limit !== null && {limit}), requiresPower: !passive, ...(battery && {battery}),
       ...(fitSeconds && {fitSeconds}), ...(sharedActions && {sharedActions})},
     notes: `${notes} Uses ${spaces} modification ${spaces === 1 ? "space" : "spaces"}.`,
-    ...(changes && {effects: [{changes}]}), ...extra};
+    ...extra, attachment: {...extra.attachment, space: spaces},
+    ...(changes && {effects: [{changes}]}),
+    ...(skill && {effects: [{changes: [change(`@Skill{${skill.name}}[system.die.modifier]`, skill.value)],
+      flags: {[combatId]: {attachmentEffectSource: {skill: {name: skill.name, swid: skill.name.toLowerCase()}}}}}]})};
 }
 
 function jets(environment, movement) {
